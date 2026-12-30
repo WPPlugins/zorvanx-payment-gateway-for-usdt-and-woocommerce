@@ -1,0 +1,3992 @@
+# Copyright (C) 2026 zorvanx
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-29T00:00:26+00:00\n"
+"Project-Id-Version: Zorvanx Payment Gateway for USDT and WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Domain: zorvanx-payment-gateway-for-usdt-and-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3462
+msgid "Zorvanx Payment Gateway for USDT and WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:4
+msgid "Accept USDT to your own wallet on TRON, BNB Chain, Ethereum, Polygon, Arbitrum, Base, Solana and TON. Non-custodial, no plugin fees."
+msgstr ""
+
+#. Author of the plugin
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6
+msgid "zorvanx"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:69
+msgid "Enter a positive refund amount no greater than the refundable remainder."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:70
+msgid "Enter the customer refund address."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:71
+msgid "Refund details changed while the link was being issued, so the stale link was discarded. Request a new link."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:72
+msgid "The server did not issue a wallet link for these details. No funds were sent."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:73
+msgid "Open refund in wallet app"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:74
+#: includes/class-usdtpay-admin.php:1779
+msgid "This wallet link does not expire and does not reserve the refundable balance: opening it again can send the same refund twice. Use it once, then record the refund TXID; if you already sent this refund, do not open the link again."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:75
+msgid "The server did not issue a wallet link. No funds were sent."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:87
+#: includes/class-usdtpay-admin.php:88
+msgid "USDT Payments"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:316
+msgid "(test token)"
+msgstr ""
+
+#. translators: 1: txid, 2: days in follow queue, 3: follow attempts
+#: includes/class-usdtpay-admin.php:915
+#, php-format
+msgid "Follow-up TXID %1$s was already queued %2$d day(s) ago with %3$d attempt(s); re-accepting does not renew its follow-up budget and it may be retired soon."
+msgstr ""
+
+#. translators: 1: txid, 2: follow attempts
+#: includes/class-usdtpay-admin.php:924
+#, php-format
+msgid "Follow-up TXID %1$s joins a queue that already used %2$d attempt(s); its follow-up budget is shared and may run out soon."
+msgstr ""
+
+#. translators: 1: txid, 2: network label
+#: includes/class-usdtpay-admin.php:977
+#, php-format
+msgid "Follow-up queue is full (32): TXID %1$s on %2$s was evicted and will no longer be followed. Review it manually."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:1790
+msgid "Refund VOIDED (not counted; claim kept):"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:1793
+msgid "Refund pending record (reserves refundable balance until activated or voided):"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:1795
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10492
+msgid "Refund recorded (not verified on-chain):"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:1875
+msgid "Resume recording this exact refund? It does not send any funds; it only finishes recording a refund already sent from your own wallet."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:1886
+msgid "A refund record is pending activation and reserves the refundable balance. It is not fully refunded yet: finish recording the exact refund already sent, do not send another one."
+msgstr ""
+
+#. translators: 1: refund amount, 2: refund network label, 3: refund address, 4: refund txid
+#. translators: 1: amount, 2: network, 3: address, 4: txid
+#: includes/class-usdtpay-admin.php:1887
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10495
+#, php-format
+msgid "%1$s USDT on %2$s to %3$s (TXID %4$s)"
+msgstr ""
+
+#. translators: 1: refund amount, 2: refund network label, 3: refund address, 4: refund txid
+#: includes/class-usdtpay-admin.php:1888
+msgid "Resume recording this refund"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2293
+msgid "Wallet addresses are locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2296
+msgid "USDTPAY_ADDRESSES is defined in wp-config.php but is not an array, so Zorvanx Payment Gateway for USDT is disabled (fail-closed) and importing is blocked. Fix the constant to an array like array( 'trc20' => 'T...' ) or remove it, then import."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2299
+msgid "Wallet addresses are defined by the USDTPAY_ADDRESSES constant in wp-config.php, so importing into settings would have no effect now and could silently take over if the constant is removed. Edit wp-config.php instead."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2435
+#: includes/class-usdtpay-admin.php:3174
+#: includes/class-usdtpay-admin.php:3177
+#: includes/class-usdtpay-admin.php:3181
+#: includes/class-usdtpay-admin.php:5082
+#: includes/class-usdtpay-admin.php:6114
+#: includes/class-usdtpay-gateway.php:330
+#: includes/class-usdtpay-gateway.php:388
+msgid "Forbidden."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2556
+msgid "USDT Payments — reconciliation"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2557
+msgid "Unpaid and unmatched USDT orders, oldest first by default so stuck payments surface before new ones. Re-verify a submitted transaction, enter a transaction ID manually, or accept a payment manually (overpaid, wrong network, late) after checking it yourself. Manual acceptance requires the manage_woocommerce capability, a reason, and is recorded in the order notes with TXID and amounts. A TXID already claimed by another order can never be accepted again."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2559
+msgid "One of the filters was not recognized and was ignored."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2562
+msgid "Search needs an order number or a full exact TXID; fragments and keywords are not searched."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2565
+msgid "The exact TXID search matched too many orders or could not be completed, so these results may be incomplete."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2568
+msgid "Your role can list USDT orders but cannot edit all of them: orders you cannot edit are shown as a single blind placeholder and exact totals are hidden. An exact TXID/order search can still confirm that a matching order exists; no order data is shown."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2571
+msgid "Too many exact searches in the last minute; wait before searching again."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2576
+msgid "Order status"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2578
+msgid "Default: pending/on-hold/cancelled/failed (any filter or search sees all statuses)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2584
+#: includes/class-usdtpay-admin.php:2631
+msgid "Payment state"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2586
+msgctxt "payment state filter"
+msgid "All"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2592
+msgid "Order # or exact TXID"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2595
+msgid "Sort"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2597
+msgid "Oldest first"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2598
+msgid "Newest first"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2601
+msgid "Filter"
+msgstr ""
+
+#. translators: 1: orders shown, 2: total matching
+#: includes/class-usdtpay-admin.php:2607
+#, php-format
+msgid "Showing %1$d of %2$d order."
+msgid_plural "Showing %1$d of %2$d orders."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: current page, 2: total pages
+#: includes/class-usdtpay-admin.php:2614
+#, php-format
+msgid "Page %1$d of %2$d."
+msgstr ""
+
+#. translators: %d: page number
+#: includes/class-usdtpay-admin.php:2620
+#, php-format
+msgid "Page %d (exact total hidden for your role)."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2627
+msgid "Order"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2628
+msgid "Status"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2629
+#: includes/class-usdtpay-admin.php:3064
+msgid "Network"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2630
+msgid "Expected"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2632
+#: includes/class-usdtpay-admin.php:2782
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10284
+msgid "TXID"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2633
+msgid "Actions"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2637
+msgid "No USDT orders match this filter."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2701
+msgid "Paid"
+msgstr ""
+
+#. translators: 1: detected network label, 2: amount or empty, 3: kind, 4: linked or follow-up
+#: includes/class-usdtpay-admin.php:2707
+#, php-format
+msgid "detected: %1$s %2$s [%3$s, %4$s]"
+msgstr ""
+
+#. translators: 1: detected network label, 2: amount or empty, 3: kind, 4: linked or follow-up
+#: includes/class-usdtpay-admin.php:2707
+msgid "exact linked"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2707
+msgid "not counted, follow-up"
+msgstr ""
+
+#. translators: 1: network label, 2: amount, 3: kind
+#: includes/class-usdtpay-admin.php:2711
+#, php-format
+msgid "partial: %1$s %2$s USDT [%3$s]"
+msgstr ""
+
+#. translators: 1: network label, 2: kind
+#: includes/class-usdtpay-admin.php:2715
+#, php-format
+msgid "follow-up (not counted/claimed): %1$s [%2$s]"
+msgstr ""
+
+#. translators: %s: total received USDT amount
+#: includes/class-usdtpay-admin.php:2722
+#, php-format
+msgid "received total: %s USDT"
+msgstr ""
+
+#. translators: %s: remaining USDT amount
+#: includes/class-usdtpay-admin.php:2725
+#, php-format
+msgid "remaining: %s USDT"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2727
+msgid "Round remainder: an exact payment is claimed for manual review, not auto-completed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2731
+msgid "Payment evidence unreadable/conflicting: acceptance and refunds are blocked until reviewed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2734
+msgid "Includes a legacy pre-claim partial (counted here only; claimed on acceptance)."
+msgstr ""
+
+#. translators: %d: record count
+#: includes/class-usdtpay-admin.php:2737
+#, php-format
+msgid "Refund records overflow: %d records kept beyond the archive cap (pending/unreadable); review."
+msgstr ""
+
+#. translators: 1: refunded total, 2: remaining refundable
+#: includes/class-usdtpay-admin.php:2740
+#, php-format
+msgid "refunded: %1$s USDT (not verified on-chain); refundable left: %2$s USDT"
+msgstr ""
+
+#. translators: 1: txid, 2: order id that claimed it
+#: includes/class-usdtpay-admin.php:2748
+#, php-format
+msgid "TXID %1$s already claimed by order #%2$d — replay, do not accept."
+msgstr ""
+
+#. translators: 1: refund amount, 2: refund network label, 3: refund address
+#: includes/class-usdtpay-admin.php:2754
+#, php-format
+msgid "%1$s USDT on %2$s to %3$s"
+msgstr ""
+
+#. translators: 1: refund amount, 2: refund network label, 3: refund address
+#: includes/class-usdtpay-admin.php:2755
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10503
+msgid "External funds (received outside this plugin)."
+msgstr ""
+
+#. translators: 1: voided by, 2: void reason
+#: includes/class-usdtpay-admin.php:2756
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10508
+#, php-format
+msgid "Voided by %1$s: %2$s"
+msgstr ""
+
+#. translators: 1: archived refund count, 2: archived refund total, 3: archived voided count, 4: archived voided total
+#: includes/class-usdtpay-admin.php:2759
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10528
+#, php-format
+msgid "Archived refund records beyond the list cap: %1$d totalling %2$s USDT (%3$d voided, %4$s USDT, not counted)."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2764
+msgid "No access to this order."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2772
+msgid "TXID (optional)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2773
+msgid "Verify"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2776
+msgid "Mark this order paid manually? Only do this after checking the payment yourself. A TXID claimed by another order will be refused."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2783
+msgid "Network the payment actually arrived on (required for wrong-network payments)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2784
+msgid "Paid on: order network"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2790
+msgid "Reason…"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2791
+#: includes/class-usdtpay-admin.php:3793
+msgid "Overpaid"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2792
+#: includes/class-usdtpay-admin.php:3794
+msgid "Underpaid, difference accepted"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2793
+#: includes/class-usdtpay-admin.php:3795
+msgid "Wrong network"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2794
+#: includes/class-usdtpay-admin.php:3796
+msgid "Late payment"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2795
+msgid "Other payment (explain in note)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2796
+#: includes/class-usdtpay-admin.php:3798
+msgid "No on-chain payment (goodwill)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2798
+msgid "TOTAL received USDT (all payments)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2799
+msgid "Note"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2800
+msgid "Accept as partial payment (order stays unpaid; remaining amount still due)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2801
+msgid "Total includes money not detected / differs from settled evidence (explain in note)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2802
+msgid "Stored TXID is not this payment; keep following it (and any unlinked detected payment) as a possible second payment, without claiming it (explain in note)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2803
+msgid "I confirm the payment arrived on the selected network (required when no detected payment backs that network)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2804
+msgid "No payment received"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2805
+msgid "Accept manually"
+msgstr ""
+
+#. translators: 1: remaining refundable or ?, 2: external allowance or ?
+#: includes/class-usdtpay-admin.php:2810
+#, php-format
+msgid "Refundable left: %1$s USDT (external-funds allowance: %2$s USDT). Records are not verified on-chain and do not create a WooCommerce refund or restock items. Check exchange memo/tag requirements and that the address is the customer wallet owner (not a token account) before sending."
+msgstr ""
+
+#. translators: 1: remaining refundable or ?, 2: external allowance or ?
+#. translators: %s: remaining refundable USDT
+#: includes/class-usdtpay-admin.php:2811
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10557
+msgid "Record this refund? It does not send any funds; it only records a refund you already sent from your own wallet."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2817
+msgid "Refund USDT"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2818
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10565
+msgid "Customer refund address"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2818
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10566
+msgid "For Solana/TON, requesting a wallet link or recording the refund sends the candidate refund address to that network's public endpoints for the wallet-owner check, even if no link is issued or the address is then rejected."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2819
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10567
+msgid "Network the refund was sent on"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2826
+msgid "External funds: received outside this plugin (record is labelled external; capped at the expected amount minus refunds already recorded)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2828
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10578
+msgid "Get wallet link (server-validated)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2830
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10583
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10584
+msgid "Refund TXID"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2831
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10586
+msgid "Record refund"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2840
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10472
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10593
+msgid "Recorded refunds include a legacy record without a readable amount, so the refundable balance is unknown and no refund assistant is offered until it is reviewed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2842
+msgid "Fully refunded (recorded total reached the received/external total)."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2843
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10594
+msgid "No refundable balance is known for this order, so no refund assistant is offered until it is reviewed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2849
+msgid "Void this refund record? It stops counting toward the refunded total, but its TXID claim is kept and can never pay another order. Record the corrected refund afterwards."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2857
+msgid "Void reason (required)"
+msgstr ""
+
+#. translators: %s: refund txid
+#: includes/class-usdtpay-admin.php:2858
+#, php-format
+msgid "Void refund %s"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2879
+msgid "← Previous"
+msgstr ""
+
+#. translators: 1: current page, 2: total pages
+#: includes/class-usdtpay-admin.php:2882
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: page number
+#: includes/class-usdtpay-admin.php:2884
+#, php-format
+msgid "Page %d"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2887
+msgid "Next →"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2906
+msgid "Export payments (CSV)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2913
+msgid "Download CSV — ALL USDT orders, all statuses incl. custom/trash (ignores the list filter above; received = total of all payments, breakdown columns are detail — do not add them)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2916
+msgid "Exporting requires the manage_woocommerce and edit_others_shop_orders capabilities (it exports every USDT order)."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2919
+msgid "Import wallet addresses"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2925
+msgid "Importing addresses requires the manage_woocommerce capability."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2929
+msgid "Coming from MyCryptoCheckout or another gateway? Paste one address per line as \"network address\", \"network:address\" or \"network=address\" (networks: trc20, bep20, ethereum, polygon, arbitrum, base, solana, ton; aliases like tron, bsc, erc20, matic, sol also work). Use \"network -\" to clear a network. A trailing \"# comment\" is allowed. Nothing is saved yet: you first get a preview showing old → new per network and every rejected line, and only confirming that preview writes the addresses. The preview already checks changed Solana/TON candidate addresses on-chain, so those candidates are sent to that network's public endpoints during the preview, even if you then cancel the import. For Solana/TON paste the wallet OWNER address, not the USDT token account / ATA / jetton wallet (checked on-chain when it changes). Never paste a seed phrase or private key."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2936
+msgid "Preview import (does not save yet)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2942
+msgid "RPC health check"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2944
+msgid "USDTPAY_ADDRESSES is defined in wp-config.php but is not an array, so no network is configured (fail-closed) and there are no endpoints to test. Fix the constant or remove it."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2946
+msgid "Tests the public endpoints of your configured networks only, with a short timeout, at most once a minute. OK means the endpoint is live and fresh for its chain and answers the verification method where probed; it does not guarantee quota. Runs only when you click, from your server. For TON it also sends your configured TON wallet address to Toncenter as owner_address (limit 1), exactly as verification does; the other probes use dummy TXIDs/signatures and send no address."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2952
+msgid "Test configured endpoints"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:2955
+msgid "The health check requires the manage_woocommerce capability."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3045
+msgid "Import preview — nothing has been saved yet."
+msgstr ""
+
+#. translators: %d: networks that will change
+#: includes/class-usdtpay-admin.php:3049
+#, php-format
+msgid "%d network will change."
+msgid_plural "%d networks will change."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: rejected lines
+#: includes/class-usdtpay-admin.php:3055
+#, php-format
+msgid "%d line was rejected and will be skipped."
+msgid_plural "%d lines were rejected and will be skipped."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-usdtpay-admin.php:3058
+msgid "Check every new address character by character before confirming: future payments go to these wallets."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3063
+msgctxt "import line number"
+msgid "Line"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3065
+msgid "Current address"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3066
+msgid "New address / result"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3079
+msgid "Will be cleared (network disabled)."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3081
+msgid "(unchanged)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3105
+msgid "Kept unchanged (still enabled, payments keep going to these wallets):"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3113
+msgid "Save these wallet addresses? New orders will pay to them."
+msgstr ""
+
+#. translators: %d: number of networks
+#: includes/class-usdtpay-admin.php:3124
+#: includes/class-usdtpay-admin.php:3136
+#, php-format
+msgid "Confirm: save %d network change"
+msgid_plural "Confirm: save %d network changes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: rejected lines
+#: includes/class-usdtpay-admin.php:3130
+#, php-format
+msgid "skipping %d rejected line"
+msgid_plural "skipping %d rejected lines"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-usdtpay-admin.php:3150
+msgid "Cancel preview"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3171
+#: includes/class-usdtpay-admin.php:3185
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5177
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8910
+msgid "Invalid request."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3204
+msgid "That import preview expired or does not match; nothing was cancelled or changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3207
+msgid "Import preview cancelled; no addresses were changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3222
+msgid "That is not a Zorvanx Payment Gateway for USDT order you can edit; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3283
+msgid "That TXID is too long; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3299
+msgid "That does not look like a transaction ID on any supported network; nothing was changed and it was not stored."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3310
+msgid "A verification for this order is already running; wait for it to finish."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3316
+msgid "Only unpaid USDT orders (pending, on-hold, cancelled or failed) can be re-verified."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3322
+msgid "No TXID to verify: paste one or wait for the customer to submit it."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3327
+msgid "A verification for this order just ran; wait a few seconds before retrying."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3337
+#: includes/class-usdtpay-admin.php:3345
+msgid "Too many re-verifications in the last minute; wait before retrying."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3563
+msgid "A concurrent verification classified a payment for this order meanwhile; that classification was kept and the previous state was NOT restored over it. The attempted TXID was not kept."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3565
+msgid "The verification lock was lost during the check, so the previous state was NOT restored; review the order before retrying."
+msgstr ""
+
+#. translators: 1: previous txid, 2: attempted txid
+#: includes/class-usdtpay-admin.php:3622
+#, php-format
+msgid "Previous TXID %1$s restored; attempted TXID %2$s was not kept."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3631
+msgid "A concurrent payment classification was kept; the previous state was NOT restored over it. The attempted TXID was not kept."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3637
+msgid "Could not take the order lock to restore the previous TXID; review the order before retrying."
+msgstr ""
+
+#. translators: 1: previous txid, 2: new txid
+#: includes/class-usdtpay-admin.php:3643
+#, php-format
+msgid "TXID changed from %1$s to %2$s."
+msgstr ""
+
+#. translators: %s: submitted txid
+#: includes/class-usdtpay-admin.php:3650
+#, php-format
+msgid "TXID submitted by admin: %s"
+msgstr ""
+
+#. translators: 1: actor, 2: txid tried, 3: result status, 4: extra detail
+#: includes/class-usdtpay-admin.php:3661
+#, php-format
+msgid "Admin re-verification by %1$s. TXID tried: %2$s. Result: %3$s. %4$s"
+msgstr ""
+
+#. translators: 1: order id, 2: result status, 3: result message
+#: includes/class-usdtpay-admin.php:3672
+#, php-format
+msgid "Order #%1$d re-verification: %2$s — %3$s"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3699
+msgid "Another verification or acceptance for this order is in progress; wait a moment and retry. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3783
+msgid "Only unpaid USDT orders (pending, on-hold, cancelled or failed) can be accepted manually."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3789
+msgid "A field is too long (TXID max 128, amount max 32, note max 500 characters); nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3797
+msgid "Other payment"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3802
+msgid "Choose a reason for the manual acceptance; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3811
+msgid "That reason needs an explanatory note; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3815
+msgid "Confirming a discrepancy or displacing the stored TXID needs an explanatory note; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3819
+msgid "A partial acceptance cannot use the overpaid/no-payment reason; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3834
+msgid "Stored detected-payment evidence for this order cannot be parsed, so acceptance is blocked until it is reviewed; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3839
+msgid "Unknown detected network; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3843
+msgid "This order has no valid USDT network; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3865
+msgid "That TXID was detected on a different network than the one selected; select its real network. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3874
+msgid "Reason \"Wrong network\" needs the network the payment actually arrived on; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3893
+msgid "A different TXID is stored for this order and is not claimed yet. Accepting another TXID (or no payment) would leave it free to pay a second order. Verify it first, or confirm explicitly that it is not this payment and explain in the note; it will stay in follow-up as a possible second payment. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3901
+msgid "Confirm explicitly that no on-chain payment was received; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3905
+msgid "A TXID was given with the \"no payment\" reason; choose a payment reason instead. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3927
+msgid "Settled payment evidence exists for this order, so it cannot be accepted as \"no payment\". Accept it with its TXID so every settled payment is claimed. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3932
+msgid "That reason asserts a payment was received, so its TXID is required; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3937
+msgid "That reason asserts a payment was received, so the TOTAL received USDT amount is required; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3943
+msgid "Total received amount must be a positive decimal within the precision of the payment network; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3948
+msgid "The expected amount of this order is unreadable, so the received amount cannot be checked; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3952
+msgid "Reason \"Overpaid\" needs a total received greater than the expected amount; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3956
+msgid "Reason \"Underpaid\" needs a total received smaller than the expected amount; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3960
+msgid "Reason \"Late\" needs at least the expected amount; for less, accept as partial or use underpaid. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:3964
+msgid "A partial acceptance needs a total received smaller than the expected amount; accept it as a full payment instead. Nothing was changed."
+msgstr ""
+
+#. translators: 1: typed total, 2: evidence total
+#: includes/class-usdtpay-admin.php:3974
+#, php-format
+msgid "Total received %1$s USDT is less than the %2$s USDT already evidenced for this order (partials/detected/second payments). Enter the TOTAL of all payments. Nothing was changed."
+msgstr ""
+
+#. translators: 1: typed total, 2: evidence total
+#: includes/class-usdtpay-admin.php:4025
+#, php-format
+msgid "Total received %1$s USDT differs from the %2$s USDT settled for this order, and the extra is not explained by a new TXID. If the extra money is real, tick the discrepancy confirmation and explain in the note. Nothing was changed."
+msgstr ""
+
+#. translators: %s: evidence total
+#: includes/class-usdtpay-admin.php:4045
+#, php-format
+msgid "Total received equals the %s USDT already evidenced, but the accepted TXID is not part of that evidence: it would be claimed while adding nothing to the declared total. Correct the total, or tick the discrepancy confirmation and explain in the note. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4054
+msgid "Total received is implausibly large for this order (over 100x the expected/evidenced amount); nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4059
+msgid "That TXID does not have the right format for the payment network; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4078
+msgid "No detected payment backs the selected network for this TXID, and the same TXID form fits other networks. Confirm explicitly that the payment arrived on the selected network; any detected copy on another network will stay in follow-up there. Nothing was changed."
+msgstr ""
+
+#. translators: 1: txid, 2: network label, 3: claiming order id
+#: includes/class-usdtpay-admin.php:4177
+#, php-format
+msgid "Detected TXID %1$s on %2$s is already claimed by order #%3$d, so it was not counted or claimed here and stays in follow-up."
+msgstr ""
+
+#. translators: 1: actor, 2: txid, 3: network label, 4: claiming order id
+#: includes/class-usdtpay-admin.php:4187
+#, php-format
+msgid "Manual acceptance REFUSED by %1$s: TXID %2$s on %3$s is already claimed by order #%4$d (replay). The order was not marked paid."
+msgstr ""
+
+#. translators: 1: txid, 2: network label, 3: claiming order id
+#: includes/class-usdtpay-admin.php:4199
+#, php-format
+msgid "Refused: TXID %1$s on %2$s already paid order #%3$d. This order was NOT marked paid."
+msgstr ""
+
+#. translators: 1: txid, 2: network label
+#: includes/class-usdtpay-admin.php:4230
+#, php-format
+msgid "Detected TXID %1$s on %2$s could not be claimed here, so it was not counted and stays in follow-up."
+msgstr ""
+
+#. translators: %s: claimed network:txid list
+#: includes/class-usdtpay-admin.php:4239
+#, php-format
+msgid "Already claimed for this order before the refusal: %s."
+msgstr ""
+
+#. translators: 1: txid, 2: network label, 3: claiming order id, 4: partial claim detail
+#: includes/class-usdtpay-admin.php:4247
+#, php-format
+msgid "Manual acceptance REFUSED: TXID %1$s on %2$s was claimed by order #%3$d first (replay). The order was not marked paid. %4$s"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4254
+msgid "Refused: that TXID was just claimed by another order. This order was NOT marked paid."
+msgstr ""
+
+#. translators: 1: txid, 2: network label, 3: partial claim detail
+#: includes/class-usdtpay-admin.php:4259
+#, php-format
+msgid "Manual acceptance stopped: the anti-replay claim for TXID %1$s on %2$s failed with a database error (not a replay). The order was not marked paid; retry. %3$s"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4266
+msgid "The anti-replay claim failed with a database error; the order was NOT marked paid. Retry in a moment."
+msgstr ""
+
+#. translators: 1: previous txid, 2: new txid
+#: includes/class-usdtpay-admin.php:4279
+#, php-format
+msgid "TXID changed during manual acceptance: %1$s → %2$s."
+msgstr ""
+
+#. translators: %s: remaining amount
+#: includes/class-usdtpay-admin.php:4460
+#, php-format
+msgid "The remaining %s USDT is a round amount with no unique suffix: an exact remainder payment will be claimed for manual review and will NOT complete the order automatically. Confirm it by hand before fulfilling."
+msgstr ""
+
+#. translators: %s: payment network label
+#: includes/class-usdtpay-admin.php:4476
+#, php-format
+msgid "No wallet address is configured for %s, so the remainder address could not be sealed; the customer will be told not to pay the remainder until the store reviews it."
+msgstr ""
+
+#. translators: 1: remaining amount, 2: payment network label
+#: includes/class-usdtpay-admin.php:4483
+#, php-format
+msgid "The remaining %1$s USDT cannot be represented exactly on the order network; it is payable only on %2$s and, being round, will need manual review after payment. It was not rounded."
+msgstr ""
+
+#. translators: 1: remaining amount, 2: payment network label
+#: includes/class-usdtpay-admin.php:4489
+#, php-format
+msgid "The remaining %1$s USDT cannot be represented exactly on the order network; the exact remainder is auto-verifiable only on %2$s. It was not rounded."
+msgstr ""
+
+#. translators: %s: remaining amount
+#: includes/class-usdtpay-admin.php:4503
+#, php-format
+msgid "The remaining %s USDT is not representable exactly on the order or payment network; it was stored unrounded and needs manual handling."
+msgstr ""
+
+#. translators: 1: remaining amount, 2: network label
+#: includes/class-usdtpay-admin.php:4531
+#, php-format
+msgid "The remaining %1$s USDT could not be reserved on %2$s (another order may hold that unique amount); review before telling the customer to pay the remainder there."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4538
+msgid "The remainder could not be reserved on any network where it is representable with a known address."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4549
+msgid "A previous remainder reservation for a different amount may still hold that unique amount until it expires; it was not released."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4571
+msgid "The partial acceptance could not be saved; review the order before retrying."
+msgstr ""
+
+#. translators: 1: actor, 2: reason, 3: txid, 4: payment network, 5: expected, 6: total received, 7: remaining, 8: note, 9: warnings
+#: includes/class-usdtpay-admin.php:4577
+#, php-format
+msgid "USDT partial payment accepted manually by %1$s. Reason: %2$s. TXID: %3$s on %4$s. Expected: %5$s USDT. Total received so far: %6$s USDT. Remaining: %7$s USDT. The order is NOT paid yet. Note: %8$s %9$s"
+msgstr ""
+
+#. translators: 1: order id, 2: remaining amount
+#: includes/class-usdtpay-admin.php:4594
+#, php-format
+msgid "Order #%1$d: partial payment accepted; %2$s USDT still due. The order was NOT marked paid."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4604
+msgid "The acceptance could not be saved; the TXID claim is kept for this order so a retry is safe. Review before retrying."
+msgstr ""
+
+#. translators: %s: actor
+#: includes/class-usdtpay-admin.php:4689
+#, php-format
+msgid "Manual acceptance by %s was recorded but WooCommerce refused to complete the order. It is in needs_review with completion pending and can be retried; it was NOT marked paid."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4694
+msgid "WooCommerce refused to complete this order; it was left in needs_review with completion pending for retry, not marked paid."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4724
+msgid "This order was cancelled, so its stock was restored at cancellation and may not have been reduced again: check inventory before fulfilling."
+msgstr ""
+
+#. translators: 1: actor, 2: reason, 3: txid, 4: order network, 5: payment network, 6: expected amount, 7: received amount, 8: free note, 9: stock warning
+#: includes/class-usdtpay-admin.php:4729
+#, php-format
+msgid "USDT payment accepted manually by %1$s. Reason: %2$s. TXID: %3$s. Order network: %4$s. Payment network: %5$s. Expected: %6$s USDT. Total received: %7$s. Note: %8$s %9$s"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4732
+msgid "(none — no on-chain payment)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4736
+msgid "(none)"
+msgstr ""
+
+#. translators: %s: final status
+#: includes/class-usdtpay-admin.php:4747
+#, php-format
+msgid "The configured final status (%s) could not be applied yet; it is pending and will be retried."
+msgstr ""
+
+#. translators: %d: order id
+#: includes/class-usdtpay-admin.php:4755
+#, php-format
+msgid "Order #%d marked paid manually."
+msgstr ""
+
+#. translators: 1: configured final status, 2: current status
+#: includes/class-usdtpay-admin.php:4800
+#, php-format
+msgid "Configured final order status %1$s was NOT applied from current status %2$s (no allowed transition; terminal orders are never resurrected). It stays pending for manual review."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4809
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5340
+msgid "Status set by Zorvanx Payment Gateway for USDT settings after verified payment."
+msgstr ""
+
+#. translators: %s: final status
+#: includes/class-usdtpay-admin.php:4821
+#, php-format
+msgid "USDT payment completed but the configured final order status (%s) could not be applied. It is pending and will be retried automatically; review manually if it persists."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4851
+#: includes/class-usdtpay-admin.php:5493
+msgid "Another operation for this order is in progress; wait a moment and retry. Nothing was changed."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-admin.php:4881
+#, php-format
+msgid "That is not a valid customer refund address for %s."
+msgstr ""
+
+#. translators: %s: rejection reason
+#: includes/class-usdtpay-admin.php:4889
+#, php-format
+msgid "Refund address rejected: %s."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4919
+msgid "That is the store wallet itself, not the customer refund address."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4925
+msgid "That address is a USDT token account / jetton wallet on-chain, not a wallet owner address. Ask the customer for their wallet owner address."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4928
+msgid "The refund address could not be checked on-chain to confirm it is a wallet owner (not a token account / ATA / jetton wallet). Verify it with the customer, and check exchange memo/tag requirements, before sending."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4949
+msgid "Recorded refunds include a legacy record without a readable amount (or conflicting duplicates), so the refundable balance is unknown and no refund can be prepared or recorded until it is reviewed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4965
+msgid "No USDT funds are known for this order, so no refund can be prepared or recorded without explicit confirmation that funds were received outside this plugin."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4972
+msgid "Nothing is left to refund: recorded refunds already reach the total received/external allowance."
+msgstr ""
+
+#. translators: 1: refund amount, 2: remaining refundable
+#: includes/class-usdtpay-admin.php:4981
+#, php-format
+msgid "Refund amount %1$s USDT exceeds the %2$s USDT still refundable (settled total received, or external allowance when confirmed, minus refunds already recorded)."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4994
+msgid "Stored payment evidence for this order cannot be parsed, so no refund can be prepared or recorded until it is reviewed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:4997
+msgid "Refunds can only be prepared or recorded on paid USDT orders."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5006
+msgid "This order was paid in test mode (no real funds), so there is no refund to prepare or record."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5009
+msgid "This order was accepted with no on-chain payment, so there is no USDT refund to prepare or record."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5087
+msgid "That is not a Zorvanx Payment Gateway for USDT order."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5096
+msgid "Unknown refund network."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5099
+msgid "A refund field is too long."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5103
+msgid "Refund amount must be a positive decimal within the precision of the refund network."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5116
+msgid "Too many refund link requests in the last minute; wait before retrying."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5124
+msgid "No wallet link can be built for that address form; send manually to the canonical address shown in the order."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5502
+msgid "Voiding a refund record needs the record TXID and a reason; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5516
+msgid "That refund record is already voided or still pending; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5528
+msgid "That refund record was not found on this order (archived records cannot be voided individually); nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5534
+msgid "The void could not be saved; nothing was changed. Review and retry."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5552
+msgid "Refund record voided; refundable balance reopened."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5561
+msgid "The void is recorded and the refundable balance reopened, but the order status could not be moved back from refunded; it will be retried automatically."
+msgstr ""
+
+#. translators: 1: actor, 2: refund txid, 3: reason, 4: refunded total, 5: remaining
+#: includes/class-usdtpay-admin.php:5571
+#, php-format
+msgid "Refund record VOIDED by %1$s. TXID: %2$s. Reason: %3$s. It no longer counts toward the refunded total, but its TXID claim is kept and can never pay another order. Recorded refunds now total %4$s USDT; refundable left: %5$s USDT. Record the corrected refund as a new record."
+msgstr ""
+
+#. translators: %d: order id
+#: includes/class-usdtpay-admin.php:5584
+#, php-format
+msgid "Refund record voided on order #%d; its TXID claim was kept."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5603
+#: includes/class-usdtpay-admin.php:5683
+#: includes/class-usdtpay-admin.php:5696
+msgid "Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5608
+msgid "A refund field is too long; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5619
+msgid "Unknown refund network; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5623
+msgid "Refund TXID is empty; existing records were kept."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-admin.php:5629
+#, php-format
+msgid "That refund TXID does not have the right format for %s; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5635
+msgid "Refund amount is required and must be a positive decimal within the precision of the refund network; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5649
+#: includes/class-usdtpay-admin.php:5732
+msgid "That refund is already recorded exactly as submitted (not verified on-chain); nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5668
+msgid "That refund TXID is already pending record on this order with different details; records are never overwritten and a pending record cannot be voided. Re-submit the exact pending refund to resume it, or review the order manually. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5692
+msgid "Too many refund recording attempts in the last minute; wait before retrying. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5703
+msgid "That is a payment TXID of this order, not a refund; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5709
+msgid "That is the payment TXID of this order, not a refund; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5735
+msgid "That refund TXID is already recorded on this order with different details; records are never overwritten. Void it with a reason first if it is wrong. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5741
+msgid "That refund TXID was already recorded on this order and archived; it cannot be recorded again. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5748
+msgid "That refund TXID is being recorded elsewhere right now; retry in a moment. Nothing was changed."
+msgstr ""
+
+#. translators: %d: order id
+#: includes/class-usdtpay-admin.php:5759
+#, php-format
+msgid "That TXID is recorded as the payment of order #%d, so it cannot also be a refund; nothing was changed."
+msgstr ""
+
+#. translators: %d: order id
+#: includes/class-usdtpay-admin.php:5772
+#, php-format
+msgid "That refund TXID is already recorded on order #%d; nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5777
+msgid "Too many orders mention that refund TXID to prove it is not a duplicate; review manually. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5780
+msgid "The duplicate-refund check could not be completed, so it cannot be proven that TXID is not already recorded elsewhere; review manually. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5806
+msgid "The refund record could not be saved, so it was NOT recorded and no TXID claim was made. Do not send another refund based on this attempt; review the order and retry recording."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5843
+msgid "That TXID was just claimed as the payment of another order, so it cannot also be a refund; the pending record was rolled back. Nothing was recorded."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5845
+msgid "The anti-replay claim for that refund TXID failed with a database error; the pending record was rolled back and no claim was kept. Nothing was recorded. Retry in a moment."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5862
+msgid "The refund record is pending and its TXID claim is kept for this order, but activation could not be saved. Re-submit the exact same refund to resume; do not send another refund."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5877
+msgid "The refund record did not persist on re-read; it stays pending with its TXID claim kept for this order. Re-submit the exact same refund to resume; do not send another refund."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5897
+msgid "USDT refund recorded in full (not verified on-chain)."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5906
+msgid "The refund is recorded in full but the order status could not be moved to refunded; it will be retried automatically."
+msgstr ""
+
+#. translators: 1: actor, 2: amount, 3: network label, 4: address, 5: refund txid, 6: refunded total, 7: remaining
+#: includes/class-usdtpay-admin.php:5916
+#, php-format
+msgid "Assisted refund recorded by %1$s (sent by merchant from their own wallet; NOT VERIFIED ON-CHAIN): %2$s USDT on %3$s to %4$s. Refund TXID: %5$s. Recorded refunds now total %6$s USDT; refundable left: %7$s USDT. This record does not create a WooCommerce refund or restock items; create the WooCommerce refund manually if your accounting needs it.%8$s%9$s"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:5924
+msgid "Funds were confirmed as received outside this plugin (external funds)."
+msgstr ""
+
+#. translators: 1: order id, 2: remaining refundable
+#: includes/class-usdtpay-admin.php:5934
+#, php-format
+msgid "Refund recorded on order #%1$d (not verified on-chain). Refundable left: %2$s USDT."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6118
+msgid "A CSV export is already running; wait for it to finish."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6124
+msgid "A CSV export ran in the last minute; wait before exporting again."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6180
+msgid "CSV export could not count the orders, so nothing was exported. Retry in a moment."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6532
+msgid "that is the Solana incinerator address — payments to it would be burned"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6540
+msgid "that is the USDT contract/mint address itself, not a wallet — payments to it would be lost"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6543
+msgid "that is a zero/burn address — payments to it would be lost"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6596
+#: includes/class-usdtpay-admin.php:6838
+msgid "Import text is too large (max 8 KB). Paste only the address lines."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6623
+msgid "Line too long; skipped."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6645
+msgid "Too many lines (max 64). Paste only the address lines."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6649
+msgid "Expected exactly \"network address\" e.g. \"trc20 T...\" (extra or missing text); skipped."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6658
+msgid "Unknown network; skipped. Use e.g. \"trc20 T...\" (networks trc20, bep20, ethereum, polygon, arbitrum, base, solana, ton; aliases tron/bsc/erc20/matic/sol/usdt-trc20 also work)."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6668
+#: includes/class-usdtpay-admin.php:6734
+#: includes/class-usdtpay-admin.php:6738
+msgid "Conflicting duplicate lines for this network; neither was imported. Keep one line and preview again."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6676
+msgid "Address too long; skipped."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-admin.php:6695
+#, php-format
+msgid "Not a valid %s address; skipped."
+msgstr ""
+
+#. translators: %s: rejection reason
+#: includes/class-usdtpay-admin.php:6705
+#, php-format
+msgid "Rejected: %s; skipped."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6722
+msgid "Duplicate line with the same address; ignored."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-admin.php:6805
+#, php-format
+msgid "%s: that address is a USDT token account / jetton wallet on-chain, not a wallet owner address; enter the owner address. It was NOT imported."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-admin.php:6811
+#, php-format
+msgid "Warning: the %s address could not be checked on-chain to confirm it is a wallet owner (not a token account / ATA / jetton wallet). Verify it is the owner address before accepting payments."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6848
+msgid "The gateway settings option is corrupted (not an array); import aborted so nothing is overwritten blindly. Save the gateway settings once, then retry."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6859
+msgid "Nothing to import: paste one \"network address\" line per network."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-admin.php:6884
+#, php-format
+msgid "Warning: the %s address already configured is a USDT token account / jetton wallet on-chain, not a wallet owner address; payments to it may be unspendable. Replace it with the owner address."
+msgstr ""
+
+#. translators: %d: networks that will change
+#: includes/class-usdtpay-admin.php:6929
+#, php-format
+msgid "Import preview ready below: %d network change."
+msgid_plural "Import preview ready below: %d network changes."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: rejected lines
+#: includes/class-usdtpay-admin.php:6933
+#, php-format
+msgid "%d rejected line. Nothing has been saved yet — review the diff and confirm."
+msgid_plural "%d rejected lines. Nothing has been saved yet — review the diff and confirm."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-usdtpay-admin.php:6961
+#: includes/class-usdtpay-admin.php:6984
+msgid "That import preview expired or does not match; paste the addresses and preview again. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6969
+msgid "Import rejected: a previewed address is a token account, not a wallet owner. Nothing was changed; preview again with the owner address."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6976
+msgid "Another address import is in progress; wait a moment and retry. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6993
+msgid "The gateway settings were deleted since that preview was made; import aborted so deleted settings are not resurrected. Preview again. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:6999
+msgid "The gateway settings option is corrupted (not an array); import aborted. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7007
+msgid "Wallet addresses changed since that preview was made; preview again so you confirm the real diff. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7018
+msgid "A previewed address no longer validates; import aborted. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7023
+msgid "Nothing to save: every previewed address was already configured or rejected."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7044
+msgid "The backup of the previous addresses could not be verified, so the import was aborted and nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7059
+#: includes/class-usdtpay-admin.php:7081
+msgid "Wallet addresses changed during the import; preview again so you confirm the real diff. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7074
+msgid "The gateway settings were deleted or corrupted during the import; import aborted so nothing is resurrected. Preview again. Nothing was changed."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7093
+msgid "The settings lock was lost during the import, so nothing was written. Preview and confirm again."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7112
+msgid "Another settings change raced the import and a non-address setting differs from the merged result; check the gateway settings (test mode / TronGrid key)."
+msgstr ""
+
+#. translators: 1: network label, 2: old address, 3: new address
+#: includes/class-usdtpay-admin.php:7124
+#, php-format
+msgid "%1$s: %2$s → %3$s"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7127
+msgid "(cleared)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7145
+msgid "The import applied, but the backup history entry could not be verified; the single verified backup still holds the previous addresses."
+msgstr ""
+
+#. translators: %s: network list
+#: includes/class-usdtpay-admin.php:7155
+#, php-format
+msgid "Import did not take effect for: %s. Check the gateway settings and try again."
+msgstr ""
+
+#. translators: %d: number of networks
+#: includes/class-usdtpay-admin.php:7165
+#, php-format
+msgid "Imported %d network address change. Previous addresses were backed up and the backup verified."
+msgid_plural "Imported %d network address changes. Previous addresses were backed up and the backup verified."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-usdtpay-admin.php:7254
+#: includes/class-usdtpay-admin.php:7677
+msgid "SKIPPED (time budget)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7288
+msgid "FAILED (no chainId answer)"
+msgstr ""
+
+#. translators: 1: reported chain id, 2: expected chain id
+#: includes/class-usdtpay-admin.php:7295
+#, php-format
+msgid "FAILED (wrong chain: reports %1$d, expected %2$d)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7311
+msgid "FAILED (no block number)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7314
+msgid "DEGRADED (block 0: endpoint is not synced)"
+msgstr ""
+
+#. translators: 1: milliseconds, 2: chain id, 3: block number
+#: includes/class-usdtpay-admin.php:7327
+#, php-format
+msgid "(%1$d ms, chainId %2$d, block %3$d"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7333
+msgid ", no head timestamp: freshness unknown"
+msgstr ""
+
+#. translators: %d: head age seconds
+#: includes/class-usdtpay-admin.php:7336
+#, php-format
+msgid ", head %d s old"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7342
+msgid ", finality tag unchecked (time budget))"
+msgstr ""
+
+#. translators: %s: finality tag
+#: includes/class-usdtpay-admin.php:7357
+#, php-format
+msgid ", %s tag unavailable"
+msgstr ""
+
+#. translators: 1: finality tag, 2: lag in blocks
+#: includes/class-usdtpay-admin.php:7374
+#, php-format
+msgid ", %1$s lag %2$d blocks"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7382
+msgid ", receipt method unchecked (time budget)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7388
+msgid ", receipt method unavailable"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7402
+#: includes/class-usdtpay-admin.php:7469
+msgid "FAILED"
+msgstr ""
+
+#. translators: 1: milliseconds, 2: finalized slot
+#: includes/class-usdtpay-admin.php:7408
+#, php-format
+msgid "DEGRADED (%1$d ms, finalized slot %2$d, freshness unchecked: time budget)"
+msgstr ""
+
+#. translators: 1: milliseconds, 2: finalized slot
+#: includes/class-usdtpay-admin.php:7422
+#, php-format
+msgid "DEGRADED (%1$d ms, finalized slot %2$d, no block time: freshness unknown)"
+msgstr ""
+
+#. translators: 1: verdict, 2: milliseconds, 3: finalized slot, 4: age seconds
+#: includes/class-usdtpay-admin.php:7449
+#, php-format
+msgid "%1$s (%2$d ms, finalized slot %3$d, %4$d s old)"
+msgstr ""
+
+#. translators: 1: milliseconds, 2: block number
+#: includes/class-usdtpay-admin.php:7477
+#, php-format
+msgid "DEGRADED (%1$d ms, block %2$d, no timestamp: freshness unknown)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7491
+msgid ", solidified/events methods unchecked (time budget)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7500
+msgid ", solidity tx-info unavailable"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7506
+msgid ", solidified height unchecked (time budget)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7516
+msgid ", solidified height unavailable"
+msgstr ""
+
+#. translators: 1: solidified block number, 2: lag in blocks
+#: includes/class-usdtpay-admin.php:7524
+#, php-format
+msgid ", solidified %1$d (lag %2$d)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7533
+msgid ", events method unchecked (time budget)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7543
+msgid ", events method unavailable"
+msgstr ""
+
+#. translators: 1: verdict, 2: milliseconds, 3: block number, 4: block age seconds, 5: method detail
+#: includes/class-usdtpay-admin.php:7550
+#, php-format
+msgid "%1$s (%2$d ms, block %3$d, %4$d s old%5$s)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7569
+msgid "FAILED (no masterchain seqno)"
+msgstr ""
+
+#. translators: 1: milliseconds, 2: masterchain seqno
+#: includes/class-usdtpay-admin.php:7577
+#, php-format
+msgid "DEGRADED (%1$d ms, masterchain seqno %2$d, no timestamp: freshness unknown)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7596
+msgid ", jetton method unchecked (no configured owner)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7599
+msgid ", jetton method unchecked (time budget)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7617
+msgid ", jetton transfers method unavailable"
+msgstr ""
+
+#. translators: 1: verdict, 2: milliseconds, 3: masterchain seqno, 4: age seconds, 5: method detail
+#: includes/class-usdtpay-admin.php:7623
+#, php-format
+msgid "%1$s (%2$d ms, masterchain seqno %3$d, %4$d s old%5$s)"
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7641
+msgid "A health check is already running; wait for it to finish."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7647
+msgid "A health check ran in the last minute; wait before running it again."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7655
+msgid "USDTPAY_ADDRESSES is defined in wp-config.php but is not an array, so no network is configured (fail-closed) and there is nothing to test. Fix the constant or remove it."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7656
+msgid "No networks are configured yet, so there is nothing to test. Add a wallet address first."
+msgstr ""
+
+#: includes/class-usdtpay-admin.php:7698
+msgid "[endpoint heights diverge]"
+msgstr ""
+
+#. translators: %s: percent value
+#: includes/class-usdtpay-blocks.php:134
+#: includes/class-usdtpay-gateway.php:2898
+#, php-format
+msgid "A crypto price adjustment of %s%% applies to the USDT amount. The exact amount is shown after placing the order."
+msgstr ""
+
+#. translators: %s: fixed USDT value
+#: includes/class-usdtpay-blocks.php:139
+#: includes/class-usdtpay-gateway.php:2903
+#, php-format
+msgid "A crypto price adjustment of %s USDT applies to the amount. The exact amount is shown after placing the order."
+msgstr ""
+
+#: includes/class-usdtpay-blocks.php:209
+msgid "Accept USDT paid directly to your own wallet on the configured networks. The customer sees the exact amount and address after placing the order and submits a transaction ID for on-chain verification."
+msgstr ""
+
+#: includes/class-usdtpay-blocks.php:220
+#: includes/class-usdtpay-gateway.php:132
+#: includes/class-usdtpay-gateway.php:887
+#: includes/class-usdtpay-gateway.php:1059
+#: includes/class-usdtpay-gateway.php:6433
+#: assets/js/blocks.js:427
+msgid "Pay with USDT (direct to our wallet)"
+msgstr ""
+
+#: includes/class-usdtpay-blocks.php:253
+#: includes/class-usdtpay-gateway.php:219
+msgid "Pay in USDT directly to our wallet, then submit your transaction ID so we can verify it on-chain. After placing the order you will see the exact amount to send: it includes a unique fraction of a cent that identifies your order, so send it exactly as shown and do not round it. No account or card needed."
+msgstr ""
+
+#: includes/class-usdtpay-blocks.php:267
+#: includes/class-usdtpay-gateway.php:3634
+msgid "TEST MODE: this is a test order. Do NOT send real USDT; it will not be fulfilled as a real paid order."
+msgstr ""
+
+#. translators: %d: payment window in hours
+#: includes/class-usdtpay-blocks.php:277
+#: includes/class-usdtpay-gateway.php:3703
+#, php-format
+msgid "After placing the order you will see the exact USDT amount, the wallet address and a QR/wallet link. You will have %d hour(s) to pay on the network you choose here; the network cannot be changed after the order is created, so choose the network where your USDT is. You also need that network coin for the transfer fee, on top of the USDT amount. Pay from your own wallet, not directly from an exchange (an exchange may deduct its fee from the amount sent). After paying, paste the transaction ID on the order page; verification then takes as long as that network needs to confirm."
+msgstr ""
+
+#: includes/class-usdtpay-blocks.php:280
+#: includes/class-usdtpay-gateway.php:3641
+#: includes/class-usdtpay-gateway.php:7082
+msgid "We verify your transaction ID by querying the public endpoints of this network (and, for wrong-network detection, the other networks this store has configured); for TON the store wallet address is sent to Toncenter instead of the TXID."
+msgstr ""
+
+#. translators: %s: native coin symbol for the network fee
+#: includes/class-usdtpay-blocks.php:289
+#: includes/class-usdtpay-gateway.php:3723
+#, php-format
+msgid "network fee in %s"
+msgstr ""
+
+#: includes/class-usdtpay-blocks.php:294
+#: includes/class-usdtpay-gateway.php:3757
+#: includes/class-usdtpay-gateway.php:6977
+msgid "Token contract:"
+msgstr ""
+
+#: includes/class-usdtpay-blocks.php:318
+#: includes/class-usdtpay-gateway.php:3765
+msgid "Solana: the address shown after placing the order is the store wallet (owner) address. Send to that address exactly as shown; do not substitute a USDT token account / associated token account (ATA) address."
+msgstr ""
+
+#: includes/class-usdtpay-blocks.php:320
+#: includes/class-usdtpay-gateway.php:3768
+msgid "TON: the address shown after placing the order is the store wallet (owner) address. Send USDT as a jetton transfer to that address exactly as shown; do not substitute a USDT jetton wallet address, and do not send native TON."
+msgstr ""
+
+#: includes/class-usdtpay-blocks.php:322
+#: includes/class-usdtpay-gateway.php:3762
+#: includes/class-usdtpay-gateway.php:5357
+msgid "TRON transfers also need energy/bandwidth: keep some extra TRX in your wallet, as the network fee may be burned in TRX if you have no energy. The fee is not deducted from the USDT amount."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:121
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10230
+msgid "Zorvanx Payment Gateway for USDT"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:122
+msgid "Accept USDT on TRON, BNB Smart Chain, Ethereum, Polygon, Arbitrum, Base, Solana and TON, paid directly to your own wallet. Non-custodial: this plugin never holds funds or keys; it verifies the customer transaction on-chain and marks the order paid. Store currency must be USD (1 USD = 1 USDT). Each order gets a unique amount (a fraction of a cent is added) so a payment can be matched to exactly one order."
+msgstr ""
+
+#. translators: %s: store currency code
+#: includes/class-usdtpay-gateway.php:249
+#, php-format
+msgid "the store currency is %s, not USD (1 USD = 1 USDT, no conversion)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:254
+msgid "no usable wallet address is configured on any supported network"
+msgstr ""
+
+#. translators: %s: comma-separated reasons the gateway is hidden
+#: includes/class-usdtpay-gateway.php:264
+#, php-format
+msgid "Zorvanx Payment Gateway for USDT is enabled but HIDDEN at checkout: %s. Customers cannot pay with USDT until this is fixed."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:270
+#: includes/class-usdtpay-gateway.php:313
+msgid "Open Zorvanx Payment Gateway for USDT settings"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:309
+msgid "Zorvanx Payment Gateway for USDT is activated but not charging yet: paste at least one wallet address and enable it to start accepting USDT."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:319
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:362
+msgid "Zorvanx Payment Gateway for USDT: the last settings-change alert email could not be sent by WordPress, so a wallet-address or settings change may have gone unnoticed. Check that outgoing mail works and review WooCommerce > Settings > Payments > Zorvanx Payment Gateway for USDT immediately."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:368
+msgid "Ask a shop manager or administrator to review the gateway settings and dismiss this notice."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:375
+msgid "I have reviewed the settings — dismiss this notice"
+msgstr ""
+
+#. translators: %s: setting key
+#: includes/class-usdtpay-gateway.php:525
+#, php-format
+msgid "The %s setting must be a single value, not a list or object. Nothing was saved."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1006
+msgid "(set via filter/constant, hidden; this field does not control it)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1009
+#: includes/class-usdtpay-gateway.php:6601
+msgid "(set, hidden)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1049
+msgid "Enable/Disable"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1051
+msgid "Enable Zorvanx Payment Gateway for USDT"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1052
+msgid "Enable this only after pasting at least one wallet address below and making sure the store currency is USD; otherwise the gateway stays hidden at checkout. Disabling stops new checkout sales, but existing orders keep being re-verified and stored/constant Solana/TON addresses are still re-checked periodically in admin/cron (sent to their endpoints); remove a Solana/TON address to stop its owner re-checks."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1056
+msgctxt "gateway setting"
+msgid "Title"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1058
+msgid "Payment method title shown at checkout."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1063
+msgctxt "gateway setting"
+msgid "Description"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1065
+msgid "Shown at checkout. The exact amount, network and wallet address are shown after placing the order."
+msgstr ""
+
+#. translators: 1: issuer status, 2: token contract/mint/master address
+#: includes/class-usdtpay-gateway.php:1073
+#, php-format
+msgid "Your own wallet address on this network. Leave empty to disable it. Issuer: %1$s. Token contract: %2$s. Never enter a private key or seed phrase."
+msgstr ""
+
+#. translators: %s: comma-separated public endpoint hosts for this network
+#: includes/class-usdtpay-gateway.php:1088
+#, php-format
+msgid "Configuring this network contacts %s from this server (the operators see the server IP address). The submitted TXID/signature is sent there for verification (TON: the merchant address is sent to Toncenter instead of the TXID), and each verification also sweeps the other configured networks."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1093
+msgid "Paste the EIP-55 checksummed (mixed-case) form from your wallet if it offers one: an all-lowercase or all-uppercase address carries no checksum, so a single mistyped character cannot be detected and payments would go to the wrong address."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1096
+msgid "Solana addresses have no checksum: a single mistyped character is still a valid-looking address, just a different one. Paste, never retype, and compare the full address against your wallet after saving."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1100
+msgid "Solana: enter your wallet (owner) address, NOT your USDT token account / associated token account (ATA) address. Verification derives the USDT ATA from the owner address, so payments to an ATA entered here cannot be credited automatically. Saving (including re-saving the same address) and importing check the candidate address on-chain (best effort), and a stored or USDTPAY_ADDRESSES constant address is re-checked periodically in admin/cron context (never during a customer checkout): the address is sent to the public Solana endpoints api.mainnet-beta.solana.com and solana-rpc.publicnode.com. A definitive SPL token account is rejected/disabled; if the check cannot decide, a persistent admin warning is shown and you must verify it is the owner address yourself."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1106
+msgid "TON: enter your wallet (owner) address, NOT your USDT jetton wallet address. Verification asks Toncenter for incoming jetton transfers to this owner address and does not verify the receiving jetton wallet itself, so payments to a jetton wallet entered here cannot be credited automatically. Saving (including re-saving the same address) and importing check the candidate address on-chain (best effort), and a stored or USDTPAY_ADDRESSES constant address is re-checked periodically in admin/cron context (never during a customer checkout): the address is sent to toncenter.com. A definitive jetton wallet (USDT or any other jetton) is rejected/disabled; if the check cannot decide, a persistent admin warning is shown and you must verify it is the owner address yourself."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1109
+msgid "T... (34 characters, starts with T)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1110
+msgid "0x... (42 characters, starts with 0x)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1111
+msgid "Wallet owner address (base58, no 0x)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1112
+msgid "UQ... / EQ... (wallet owner address)"
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-gateway.php:1116
+#, php-format
+msgid "USDT wallet — %s"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1130
+#: includes/class-usdtpay-gateway.php:6661
+msgid "Minimum confirmations"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1132
+msgid "Blocks required before an order is marked paid (1-100). Each network also has a built-in finality floor this setting cannot lower (for example Ethereum 12 blocks, TRON 19 plus a solidified receipt, Solana a finalized transaction), so a low value here does not make every network confirm that fast. The defaults are fine to start with."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1141
+#: includes/class-usdtpay-gateway.php:6662
+msgid "Payment window (hours)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1143
+msgid "Unpaid orders are cancelled after this many hours (1–720)."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1152
+msgid "Crypto price adjustment"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1155
+msgctxt "amount adjustment"
+msgid "None"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1156
+msgid "Percentage markup/discount"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1157
+msgid "Fixed markup/discount (USDT)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1162
+msgid "Adjustment value"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1164
+msgid "Positive adds a markup, negative gives a discount. Example: -2 for 2% off with percent, or 0.50 fixed. A comma decimal separator is accepted (0,50), except a comma followed by exactly three digits (1,000), which is ambiguous with a thousands separator and is refused: write 1.000 or 1000. Percent must be above -100 and at most 1000; fixed must be between -1000000 and 1000000. Amounts are calculated to 6 decimal places and a unique fraction of a cent is added per order. If the adjustment would make an order total zero or negative, checkout is refused instead of charging a minimum amount."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1169
+#: includes/class-usdtpay-gateway.php:6658
+msgid "Order status after verified payment"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1172
+msgid "Processing (WooCommerce default)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1173
+msgctxt "order status"
+msgid "Completed"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1174
+msgid "On hold (manual review)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1179
+#: includes/class-usdtpay-gateway.php:6657
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10398
+msgid "Test mode"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1181
+msgid "Enable test mode (test orders are completed with a random per-order token generated by an admin in the order meta box, without any real payment)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1182
+msgid "For setup testing only. The word \"test\" is never accepted as a transaction ID: an admin must generate a random, single-use token for each test order from its meta box and submit that token as the transaction ID. Each token expires after 2 hours, test mode switches itself off 2 hours after being enabled, and switching it off invalidates any tokens already issued. Never leave test mode on in a live store."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1186
+msgid "Extra instructions"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1188
+msgid "Optional extra text shown with the payment instructions. Placeholders: {amount} {network} {address} {order_id} {contract} {issuer}. Placeholder values are always escaped as plain text. Changing this text emails the site admin, and it cannot be changed while USDTPAY_LOCK_ADDRESSES is on."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1192
+msgid "Estimated network fee"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1194
+msgid "Show the estimated network fee in the payment box (EVM networks)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1195
+msgid "When on, rendering the payment box may query that network's public endpoints for the gas price (cached for 60 seconds, then served stale and labelled recent for up to 300 seconds; no address, amount or TXID is sent). When off, no fee-estimate requests are made and the box shows generic fee wording instead."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1200
+msgid "Trust Wallet link (TRON)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1202
+msgid "Show the Trust Wallet link/QR for TRON payments"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1203
+msgid "When on, the TRON payment box shows a link.trustwallet.com link and QR carrying the store address, exact amount and token contract; a customer who clicks or scans it exposes their IP address and browser user-agent to Trust Wallet. When off, TRON customers copy the address and amount manually and no Trust Wallet URL is shown. The assisted-refund link an admin explicitly requests is not affected."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1208
+msgid "TronGrid API key (optional)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1210
+msgid "Optional. Without a key, TRON verification uses the keyless TronGrid limit and may be rate-limited (HTTP 429) on busy stores. If set, the key is stored in plain text in the database (gateway settings) and sent only to api.trongrid.io (TRON verification and the RPC health check) as the TRON-PRO-API-KEY header; it is never sent to any other endpoint, never shown at checkout, in this settings form or in REST responses (shown only as \"set, hidden\"), and settings-change alert emails only say that it changed, never the value. The usdtpay_trongrid_api_key filter and the USDTPAY_TRONGRID_API_KEY constant in wp-config.php take precedence over this field. Leave the field empty to keep the current key; type a new key to replace it; tick \"Clear the TronGrid API key\" below to remove it (via REST, send trongrid_api_key_clear as yes). Clearing is always allowed, even while settings are locked."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1215
+msgid "Clear TronGrid API key"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1217
+msgid "Clear the TronGrid API key on save (the key field above is never shown; leaving it empty keeps the current key)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1218
+msgid "One-shot action: ticking this and saving removes the stored key. It is never stored as ticked."
+msgstr ""
+
+#. translators: %s: network label of the pasted token contract
+#: includes/class-usdtpay-gateway.php:1275
+#, php-format
+msgid "That is the USDT token contract on %s, not your wallet: paste the address of your own wallet instead."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1285
+msgid "It looks like an EVM address but its mixed-case (EIP-55) checksum does not check out: copy the whole address again from your wallet without changing any letter case."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1287
+msgid "That address cannot be used as a merchant wallet on this network (for example a zero, burn, system or token-contract address). Paste your own wallet address."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1290
+msgid "That looks like an EVM (0x...) address, which does not belong on this network. Paste the wallet address for this network, or put that address in an EVM network field."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1293
+msgid "That looks like a TRON (T...) address, which does not belong on this network. Paste the wallet address for this network, or put that address in the TRON field."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1296
+msgid "That looks like a Solana address, which does not belong on this network. Paste the wallet address for this network, or put that address in the Solana field."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1299
+msgid "That looks like a TON address, which does not belong on this network. Paste the wallet address for this network, or put that address in the TON field."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1302
+msgid "Expected format: a TRON address starting with T (34 characters)."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1303
+msgid "Expected format: an EVM address starting with 0x (42 characters), ideally the mixed-case checksummed form from your wallet."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1304
+msgid "Expected format: your Solana wallet (owner) address in base58, with no 0x prefix."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1305
+msgid "Expected format: your TON wallet (owner) address, usually starting with UQ or EQ."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1325
+msgid "Wallet addresses are defined by the USDTPAY_ADDRESSES constant in wp-config.php, so the address fields were not saved and any stored copies were cleared. Change the constant to change an address."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1331
+msgid "Wallet addresses are locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php. The submitted address change was NOT saved; the previous address is still the one being charged to."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1336
+msgid "A wallet address was submitted in an invalid format and was not saved."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-gateway.php:1344
+#, php-format
+msgid "The wallet address for %s is not valid for that network. It was not saved; the previous value was kept."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1401
+msgid "The Solana address was NOT saved; the previous address was kept: on-chain the submitted address is an SPL token account (associated token account / ATA), not a wallet (owner) address. Enter the wallet owner address instead; verification derives the USDT ATA from the owner, so payments to an ATA entered here can be stranded in a nested account."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1402
+msgid "The TON address was NOT saved; the previous address was kept: on-chain the submitted address is a USDT jetton wallet, not a wallet (owner) address. Enter the wallet owner address instead; verification looks up incoming transfers by owner address without verifying the receiving jetton wallet, so payments to a jetton wallet entered here can be stranded in a nested account."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1408
+msgid "The Solana address was NOT saved and the network was cleared: on-chain it is an SPL token account (associated token account / ATA), not a wallet (owner) address. Enter the wallet owner address instead; verification derives the USDT ATA from the owner, so payments to an ATA entered here can be stranded in a nested account."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1409
+msgid "The TON address was NOT saved and the network was cleared: on-chain it is a USDT jetton wallet, not a wallet (owner) address. Enter the wallet owner address instead; verification looks up incoming transfers by owner address without verifying the receiving jetton wallet, so payments to a jetton wallet entered here can be stranded in a nested account."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1419
+msgid "Warning: the Solana address could not be confirmed on-chain and it is off the ed25519 curve, like a program-derived account (every ATA is one) rather than a normal wallet keypair. It stays configured, but verify very carefully that it is the wallet owner address before accepting payments."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1421
+msgid "Warning: the Solana address could not be checked on-chain to confirm it is a wallet (owner) address and not an SPL token account / associated token account (ATA). It stays configured, but verify it is the owner address before accepting payments: an ATA entered here can strand funds in a nested account."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1422
+msgid "Warning: the TON address could not be checked on-chain to confirm it is a wallet (owner) address and not a USDT jetton wallet. It stays configured, but verify it is the owner address before accepting payments: a jetton wallet entered here can strand funds in a nested account."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1444
+msgid "Warning: Solana addresses have no checksum, so a mistyped character cannot be detected. Compare the saved Solana address character by character against your wallet before accepting payments."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-gateway.php:1450
+#, php-format
+msgid "Warning: the %s address was saved in uniform case, which carries no EIP-55 checksum, so a mistyped character cannot be detected. Compare it character by character against your wallet, or paste the checksummed mixed-case form instead."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:1494
+msgid "Another settings change or address import is in progress, so these settings were NOT saved. Wait a moment and save again."
+msgstr ""
+
+#. translators: 1: number of rejected changes, 2: number of warnings
+#: includes/class-usdtpay-gateway.php:1530
+#, php-format
+msgid "Partial save: %1$d submitted change was NOT saved (see the error above); every other setting in this form WAS saved. Warnings shown: %2$d."
+msgid_plural "Partial save: %1$d submitted changes were NOT saved (see the errors above); every other setting in this form WAS saved. Warnings shown: %2$d."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-gateway.php:2091
+#, php-format
+msgid "Zorvanx Payment Gateway for USDT: the configured %s address is a token account (Solana ATA / TON jetton wallet), not a wallet owner address, so that network is DISABLED for new orders. Replace it with the wallet owner address in WooCommerce > Settings > Payments > Zorvanx Payment Gateway for USDT (or in the USDTPAY_ADDRESSES constant). Pending orders on that network are told not to pay until the store confirms."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-gateway.php:2100
+#, php-format
+msgid "Zorvanx Payment Gateway for USDT: the configured %s address could not be checked on-chain to confirm it is a wallet owner address and not a token account (Solana ATA / TON jetton wallet). The network stays active; verify it is the owner address yourself, because payments to a token account entered as the owner can be stranded. The check retries automatically in admin/cron."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2103
+msgid "This Solana address is also off the ed25519 curve, like a program-derived account (every ATA is one) rather than a normal wallet keypair: verify very carefully that it is the wallet owner address before accepting payments."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2463
+msgid "A settings field was submitted in an invalid format and was not saved."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2469
+msgid "Settings are locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php. The submitted change to the title, description, instructions, test mode, final status, price adjustment or enabled state was NOT saved."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2524
+msgid "The TronGrid API key was submitted in an invalid format and was not saved."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2551
+msgid "The TronGrid API key is not valid (letters, digits, dot, underscore and hyphen only, at most 128 characters) and was not saved; the previous value was kept."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2555
+msgid "The TronGrid API key is locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php. The submitted change was NOT saved (clearing it is always allowed)."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2633
+msgid "Test mode is locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php. The submitted change was NOT saved."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2649
+msgid "The order status after verified payment was not valid and was not saved."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2656
+msgid "Settings are locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php. The submitted change was NOT saved."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2675
+msgid "Zorvanx Payment Gateway for USDT enabled/disabled is locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php. The submitted change was NOT saved."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2692
+msgid "The crypto price adjustment type was not valid and was not saved."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2697
+#: includes/class-usdtpay-gateway.php:2783
+msgid "The crypto price adjustment is locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php. The submitted change was NOT saved; orders keep being charged with the previous adjustment."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2714
+#: includes/class-usdtpay-gateway.php:2726
+msgid "The crypto price adjustment was NOT saved: the submitted value is not valid for the selected adjustment type, so the previous type and value were both kept. Enter a value that fits the new type and save again."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2755
+msgid "The adjustment value was submitted in an invalid format and was not saved."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2762
+msgid "The adjustment value is ambiguous (a comma followed by exactly three digits could be a thousands separator) and was not saved. Write it with a dot decimal separator, for example 1.000 or 1000."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:2778
+msgid "The adjustment value is not valid and was not saved. Use a plain decimal number (dot or comma, no scientific notation, up to 6 decimal places). Percent must be above -100 and at most 1000; fixed must be between -1000000 and 1000000."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3039
+msgid "Minimum confirmations are locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php. The submitted change was NOT saved."
+msgstr ""
+
+#. translators: %d: confirmations value still in force
+#: includes/class-usdtpay-gateway.php:3048
+#, php-format
+msgid "Minimum confirmations must be a whole number from 1 to 100. It was not saved; it stays at %d."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3093
+msgid "The payment window is locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php. The submitted change was NOT saved."
+msgstr ""
+
+#. translators: %d: payment window in hours still in force
+#: includes/class-usdtpay-gateway.php:3099
+#, php-format
+msgid "The payment window must be a whole number of hours from 1 to 720. It was not saved; it stays at %d."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3352
+msgid "Zorvanx Payment Gateway for USDT is visible at checkout."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3353
+msgid "Zorvanx Payment Gateway for USDT is hidden at checkout. Complete the checklist below, then save."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3356
+msgid "Store currency is USD (1 USD = 1 USDT)."
+msgstr ""
+
+#. translators: %s: comma-separated active network labels
+#: includes/class-usdtpay-gateway.php:3361
+#, php-format
+msgid "Wallet configured for: %s."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3364
+msgid "Paste at least one wallet address below (leave a network empty to keep it off; never paste a private key or seed phrase)."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3367
+msgid "Gateway enabled (Enable Zorvanx Payment Gateway for USDT, below)."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3370
+msgid "Test mode is ON: only staff can check out with this gateway. Turn it off before selling."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3371
+msgid "Test mode is off."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3373
+msgid "To test before opening: enable test mode below, place an order as staff, generate its token in the order meta box and submit that token as the transaction ID (test mode switches itself off after 2 hours). Then turn test mode off and make one small real payment per network you open, from your own wallet."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3376
+msgid "Check RPC health and import wallet addresses"
+msgstr ""
+
+#. translators: %s: per-network public endpoint hosts, generated from the network registry
+#: includes/class-usdtpay-gateway.php:3393
+#, php-format
+msgid "External services: configuring a network instructs this server to contact that network's public endpoints (%s). Verification sends the customer's TXID/signature to the configured networks, wrong-network sweep included (for TON the merchant address is sent to Toncenter instead of the TXID), the operators see this server's IP address, and Solana/TON candidate addresses are sent for the wallet-owner check when saved, imported (including the import preview) or typed as a refund address. Do not configure a network whose endpoints or terms you do not accept; see External services in the plugin readme for the operators, their terms and exactly what is sent."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3397
+msgid "Zorvanx Payment Gateway for USDT requires WooCommerce 8.2 or later, so the gateway is hidden at checkout. Existing orders keep their payment instructions. Update WooCommerce to re-enable checkout."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3400
+msgid "Wallet addresses, title, description, extra instructions, test mode (switching it OFF is always allowed), the final order status, the crypto price adjustment, minimum confirmations, the payment window and the enabled/disabled state are locked by the USDTPAY_LOCK_ADDRESSES constant in wp-config.php and cannot be changed here. Emergency: to disable the gateway or change a locked value, remove or set USDTPAY_LOCK_ADDRESSES to false in wp-config.php first. Verify the effective addresses below are really yours before relying on the lock."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3403
+msgid "USDTPAY_ADDRESSES is defined in wp-config.php but is not an array, so Zorvanx Payment Gateway for USDT is DISABLED (fail-closed): no network is offered and the addresses stored in the database are NOT used as a fallback. Fix the constant to an array like array( 'trc20' => 'T...' ) or remove it."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3407
+msgid "USDTPAY_ADDRESSES locks only the wallet addresses. Sensitive settings (test mode, enabled, adjustment, title/description/instructions, final status, confirmations, expiry, TronGrid API key) can still be changed here and via REST. Define USDTPAY_LOCK_ADDRESSES as true in wp-config.php to lock them too."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3409
+msgid "Wallet addresses are defined by the USDTPAY_ADDRESSES constant in wp-config.php and are the only ones used. The address fields below are read-only, are not saved, and any copies stored in the database are cleared on save so they cannot silently become live if the constant is removed."
+msgstr ""
+
+#. translators: %s: comma-separated network ids
+#: includes/class-usdtpay-gateway.php:3415
+#, php-format
+msgid "USDTPAY_ADDRESSES contains invalid entries for: %s. Those networks are not offered. Check the network ids and that each address is valid for its network."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-gateway.php:3433
+#, php-format
+msgid "The configured %s address is a token account (Solana ATA / TON jetton wallet), not a wallet owner address, so that network is DISABLED for new orders and pending orders on it are told not to pay. Replace it with the wallet owner address."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-gateway.php:3439
+#, php-format
+msgid "Warning: the configured %s address could not be checked on-chain to confirm it is a wallet owner address and not a token account. The network stays active; verify it is the owner address yourself. The check retries automatically in admin/cron."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3446
+msgid "Effective wallet addresses currently being charged to:"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3453
+msgid "The crypto price adjustment is invalid (check the type and value: plain decimal, dot or comma, percent above -100 and at most 1000, fixed between -1000000 and 1000000). The gateway stays hidden at checkout until it is fixed; no amount is guessed."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3457
+msgid "The last settings-change alert email could not be sent by WordPress. Check that outgoing mail works, or address changes may go unnoticed."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3460
+msgid "Test mode is ON: test orders can be completed with no real payment by submitting a random per-order token generated by an admin in the order meta box (single use; the word \"test\" is not accepted). Test mode switches itself off 2 hours after it was enabled. Turn it off before selling."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3463
+msgid "Zorvanx Payment Gateway for USDT requires the store currency to be USD (1 USD = 1 USDT). The gateway stays hidden at checkout until the currency is USD."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3468
+msgid "This server runs 32-bit PHP, so Solana is not offered for new orders: its USDT token account cannot be derived or verified there. Existing Solana orders keep their instructions and are never auto-credited on this build; reconcile them manually or move to 64-bit PHP."
+msgstr ""
+
+#. translators: %s: comma-separated network labels
+#: includes/class-usdtpay-gateway.php:3489
+#, php-format
+msgid "This server runs 32-bit PHP, so the EIP-55 checksum of mixed-case EVM addresses cannot be verified and these networks are NOT offered: %s. Move to 64-bit PHP to use checksummed addresses. Do not simply lowercase an address to make it appear unless you have verified every character against your wallet: uniform-case addresses carry no typo protection."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3496
+msgid "Add at least one valid wallet address on any supported network or the gateway stays hidden at checkout. Use an address you control; never enter a private key or seed phrase."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3651
+#: includes/class-usdtpay-gateway.php:3850
+msgid "USDT payment cannot be used for this cart total with the current price adjustment. Please choose another payment method or contact the store."
+msgstr ""
+
+#. translators: %s: estimated USDT amount before the unique fraction
+#: includes/class-usdtpay-gateway.php:3657
+#, php-format
+msgid "Estimated amount for this cart: about %s USDT, plus a unique fraction of less than 0.01 USDT that identifies your order. The exact amount is shown after placing the order."
+msgstr ""
+
+#. translators: %s: network label frozen in the order snapshot
+#: includes/class-usdtpay-gateway.php:3709
+#: assets/js/blocks.js:582
+#, js-format,php-format
+msgid "This order already has payment instructions on %s, so the network cannot be changed here."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3713
+#: assets/js/blocks.js:576
+msgid "Network you will pay on"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3827
+#: includes/class-usdtpay-gateway.php:4238
+msgid "TEST MODE: this gateway is in test mode and is not accepting real orders. Do NOT send real USDT."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3833
+#: includes/class-usdtpay-gateway.php:4248
+msgid "The USDT payment terms changed since this checkout was loaded. Reload the checkout and review them before ordering."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3840
+#: includes/class-usdtpay-gateway.php:3845
+#: includes/class-usdtpay-gateway.php:4458
+#: includes/class-usdtpay-gateway.php:4471
+msgid "USDT payment is temporarily unavailable. Please choose another payment method or contact the store."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3860
+#: includes/class-usdtpay-gateway.php:4435
+msgid "Please choose the USDT network you will pay on. If no network choice is shown, reload the checkout page and try again; your payment network was not assumed for you."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:3864
+#: includes/class-usdtpay-gateway.php:4426
+#: includes/class-usdtpay-gateway.php:4439
+msgid "The USDT network you selected is not available. Please choose one of the networks shown and try again; your payment network was not changed for you."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4179
+msgid "This order is being processed right now. Please wait a moment and check your order page before paying again."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4210
+msgid "Order not found."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4217
+msgid "This order was placed with a different payment method and cannot be paid with USDT here. Please contact the store."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4265
+#: includes/class-usdtpay-gateway.php:4297
+msgid "This order can no longer be paid. Please contact the store."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4273
+msgid "The USDT network you selected is not valid. Please choose one of the networks shown and try again."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-gateway.php:4289
+#, php-format
+msgid "This order already has USDT payment instructions on %s, so the network cannot be changed here. Use the instructions on your order page, or contact the store before paying on any other network."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4303
+msgid "USDT payment is not available for this order right now. Please contact the store before paying; do not send USDT yet."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4307
+msgid "The payment instructions for this order could not be verified against the current order total. Please contact the store before paying; do not send USDT yet."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4312
+msgid "The payment window for this order has expired. Please contact the store before paying; do not send USDT to the old instructions."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4319
+msgid "A USDT payment for this order is under review by the store. Do not pay again; please contact the store with your transaction ID."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4323
+msgid "The payment state for this order could not be verified. Please contact the store before paying; do not send USDT yet."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4327
+msgid "The store wallet for this network changed after this order was placed. Please contact the store and wait for them to confirm the current address and amount before paying; do not send USDT to the old instructions."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4336
+msgid "USDT payment is temporarily unavailable. Please contact the store before paying; do not send USDT yet."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4351
+msgid "The exact USDT amount for this order could not be reserved, so these instructions are not payable. Please contact the store before paying; do not send USDT yet."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4360
+#: includes/class-usdtpay-gateway.php:4367
+msgid "This order could not be updated. Please contact the store before paying; do not send USDT yet."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4374
+msgid "Resumed the existing USDT payment instructions for this order without changing the network, address, amount or expiry."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4377
+#: includes/class-usdtpay-gateway.php:4590
+msgid "This order could not be placed on hold. Please contact the store before paying; do not send USDT yet."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4396
+msgid "A USDT payment attempt is already in progress for this order. Please contact the store before paying again."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4401
+#: includes/class-usdtpay-gateway.php:4413
+msgid "USDT payment is not available for this order."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4407
+msgid "This order is not awaiting payment and cannot be paid with USDT here. Please contact the store."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4446
+msgid "The USDT amount for this order could not be calculated, so no payment was started. Please choose another payment method or contact the store."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4513
+msgid "USDT payment is temporarily unavailable due to a store database error, so no payment was started. Please try again in a few minutes or contact the store."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4514
+msgid "A unique USDT amount could not be reserved for this order, so no payment was started. Please try again in a few minutes or contact the store."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4575
+msgid "This order could not be updated, so no payment was started. Please contact the store; do not send USDT yet."
+msgstr ""
+
+#. translators: 1: network label, 2: exact USDT amount
+#: includes/class-usdtpay-gateway.php:4583
+#, php-format
+msgid "Awaiting USDT payment on %1$s. Exact unique amount for this order: %2$s USDT. The order will be marked paid after on-chain verification of the customer transaction ID."
+msgstr ""
+
+#. translators: 1: date/time, 2: timezone, 3: hours remaining
+#: includes/class-usdtpay-gateway.php:4717
+#, php-format
+msgid "%1$s (%2$s, in about %3$d hour)"
+msgid_plural "%1$s (%2$s, in about %3$d hours)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-usdtpay-gateway.php:4788
+msgctxt "payment state"
+msgid "Awaiting payment"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4789
+msgctxt "payment state"
+msgid "Awaiting transaction ID"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4790
+msgctxt "payment state"
+msgid "Confirming"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4791
+msgctxt "payment state"
+msgid "Paid on wrong network"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4792
+msgctxt "payment state"
+msgid "Wrong-network payment confirming"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4793
+msgctxt "payment state"
+msgid "Overpaid"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4794
+msgctxt "payment state"
+msgid "Underpaid"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4795
+msgctxt "payment state"
+msgid "Underpaid (review)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4796
+msgctxt "payment state"
+msgid "Needs review"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4797
+msgctxt "payment state"
+msgid "Failed"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4798
+msgctxt "payment state"
+msgid "No USDT in transaction"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4799
+msgctxt "payment state"
+msgid "Wrong recipient"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4800
+msgctxt "payment state"
+msgid "Expired"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4801
+msgctxt "payment state"
+msgid "Paid"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4802
+msgctxt "payment state"
+msgid "Paid (manual)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4803
+msgctxt "payment state"
+msgid "Paid (test)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4804
+msgctxt "payment state"
+msgid "Second payment detected"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4805
+msgctxt "payment state"
+msgid "Wallet address changed"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:4806
+msgctxt "payment state"
+msgid "No payment received"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:5291
+msgid "This is a TEST order: do NOT send real USDT for it. Test orders are completed with a test token generated by the store admin; if you already sent an exact real payment, contact the store, as it may be credited as a real payment after review."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:5299
+msgid "IMPORTANT: do NOT pay for this order yet. USDT payment is currently unavailable at this store, so please contact the store before sending anything. If you already paid, open your order page and submit the transaction ID."
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-gateway.php:5304
+#, php-format
+msgid "IMPORTANT: do NOT pay for this order yet. The store wallet for %s changed after this order was placed, the payment window expired, or the payment instructions could not be verified, so the address and amount on this order must be confirmed by the store before you send anything. Please contact the store and do not send USDT until they confirm the current address and amount. If you already paid, open your order page and submit the transaction ID."
+msgstr ""
+
+#. translators: 1: received amount, 2: expected amount
+#: includes/class-usdtpay-gateway.php:5327
+#, php-format
+msgid "We received %1$s of %2$s USDT and the store confirmed the remainder below. Send only the remaining amount, not the full amount again; the order is confirmed by the store after review, not automatically."
+msgstr ""
+
+#. translators: 1: amount, 2: network label, 3: issuer, 4: address, 5: token contract, 6: expiry date/time
+#: includes/class-usdtpay-gateway.php:5339
+#, php-format
+msgid "Pay exactly %1$s USDT on %2$s (%3$s) to %4$s before %6$s, then open your order page and submit the transaction ID so we can verify it. The amount identifies this order: send it exactly as shown and do not round it. Token contract: %5$s. Sending on any other network, or a different token, may not be credited and may be unrecoverable; contact the store if that happens."
+msgstr ""
+
+#. translators: 1: amount, 2: network label, 3: issuer, 4: address, 5: token contract
+#: includes/class-usdtpay-gateway.php:5349
+#, php-format
+msgid "Pay exactly %1$s USDT on %2$s (%3$s) to %4$s, then open your order page and submit the transaction ID so we can verify it. The amount identifies this order: send it exactly as shown and do not round it. Token contract: %5$s. Sending on any other network, or a different token, may not be credited and may be unrecoverable; contact the store if that happens."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:5360
+msgid "Solana: the address above is the store wallet (owner) address. Send to that address exactly as shown; do not substitute a USDT token account / associated token account (ATA) address, or the payment may not be credited automatically."
+msgstr ""
+
+#. translators: %s: payment comment
+#: includes/class-usdtpay-gateway.php:5367
+#, php-format
+msgid "TON: the address above is the store wallet (owner) address; do not substitute a USDT jetton wallet address. Send USDT as a jetton transfer (not native TON) to the owner address and include this comment: %s"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:5370
+msgid "TON: the address above is the store wallet (owner) address; do not substitute a USDT jetton wallet address. Send USDT as a jetton transfer (not native TON) to the owner address."
+msgstr ""
+
+#. translators: %d: confirmations so far
+#: includes/class-usdtpay-gateway.php:5433
+#, php-format
+msgid "We found your payment and it is confirming on-chain (%d confirmation so far). Do not pay again; the store will confirm your order once it reaches the required confirmations."
+msgid_plural "We found your payment and it is confirming on-chain (%d confirmations so far). Do not pay again; the store will confirm your order once it reaches the required confirmations."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-usdtpay-gateway.php:5436
+msgid "We found your payment and it is confirming on-chain. Do not pay again; the store will confirm your order once it reaches the required confirmations."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:5439
+msgid "That transaction looks like a payment on a different network than this order requires, so it cannot be credited automatically. Do not pay again yet; contact the store with your transaction ID."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:5441
+msgid "We received more than the exact amount for this order. Do not pay again; the store will review and confirm your order manually. Keep your transaction ID."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:5443
+msgid "We found a payment for this order, but it needs manual review by the store before it can be confirmed. Do not pay again; keep your transaction ID and contact the store if you have not heard back."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:5447
+msgid "The transaction ID submitted for this order could not be credited as a USDT payment to the store wallet on the required network. Do not pay again yet; contact the store with your transaction ID."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:5449
+msgid "We received part of your USDT payment and it is under review by the store. Do not send anything more until the store confirms the exact remainder; a partial payment does not complete the order automatically."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:5451
+msgid "We received your transaction ID and are verifying it on-chain. Do not pay again; the store will confirm your order after verification."
+msgstr ""
+
+#. translators: 1: total characters, 2: sha256 of the full value
+#: includes/class-usdtpay-gateway.php:6567
+#, php-format
+msgid "…[truncated: %1$d characters total, sha256 %2$s; parts not shown — review the full value in settings]…"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6598
+#: includes/class-usdtpay-gateway.php:6645
+#: includes/class-usdtpay-gateway.php:6646
+msgid "(empty)"
+msgstr ""
+
+#. translators: %s: network label
+#: includes/class-usdtpay-gateway.php:6642
+#, php-format
+msgid "Wallet address — %s"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6653
+msgid "Gateway enabled"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6654
+msgid "Checkout title"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6655
+msgid "Checkout description"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6656
+msgid "Extra payment instructions"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6659
+msgid "Crypto price adjustment type"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6660
+msgid "Crypto price adjustment value"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6663
+msgid "TronGrid API key"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6664
+msgid "Show estimated network fee"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6665
+msgid "Trust Wallet link/QR for TRON"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6699
+msgid "(pre-existing value, now armed)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6722
+msgid "unknown (no logged-in user: WP-CLI, cron or other code)"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6747
+msgid "Zorvanx Payment Gateway for USDT was configured for the first time. If you did not do this, your site may be compromised."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6749
+msgid "Zorvanx Payment Gateway for USDT settings were just DELETED: the gateway is disabled and its wallet addresses are gone. If you did not do this, your site may be compromised."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6750
+msgid "Zorvanx Payment Gateway for USDT settings were just changed. If you did not make this change, your site may be compromised: check WooCommerce > Settings > Payments > Zorvanx Payment Gateway for USDT immediately and review recent admin activity."
+msgstr ""
+
+#. translators: %s: old value
+#: includes/class-usdtpay-gateway.php:6756
+#, php-format
+msgid "Old: %s"
+msgstr ""
+
+#. translators: %s: new value
+#: includes/class-usdtpay-gateway.php:6761
+#, php-format
+msgid "New: %s"
+msgstr ""
+
+#. translators: %s: actor description
+#: includes/class-usdtpay-gateway.php:6768
+#, php-format
+msgid "Changed by: %s"
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-usdtpay-gateway.php:6775
+#, php-format
+msgid "IP address: %s"
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-usdtpay-gateway.php:6780
+#, php-format
+msgid "Request IP address: %s (no logged-in user: this may be the cron/proxy/auto-expire request that triggered the change, not necessarily the actor)"
+msgstr ""
+
+#. translators: %s: date/time
+#: includes/class-usdtpay-gateway.php:6786
+#, php-format
+msgid "Time: %s"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6790
+msgid "Note: USDTPAY_ADDRESSES is defined in wp-config.php, so database address values do not affect checkout; the effective addresses come from the constant."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6792
+msgid "Pending orders keep the address that was shown when they were placed; customers with a changed address are told not to pay until the store confirms. Review pending USDT orders after any unexpected change."
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-usdtpay-gateway.php:6800
+#, php-format
+msgid "[%s] Zorvanx Payment Gateway for USDT configured for the first time"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-usdtpay-gateway.php:6806
+#, php-format
+msgid "[%s] Zorvanx Payment Gateway for USDT settings DELETED"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-usdtpay-gateway.php:6812
+#, php-format
+msgid "[%s] Zorvanx Payment Gateway for USDT settings changed"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6853
+msgid "Your USDT payment has been verified on-chain. Thank you!"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6855
+msgid "Your order is awaiting review by the store. Please do not pay again."
+msgstr ""
+
+#. translators: %s: remaining time to pay, formatted as a countdown
+#: includes/class-usdtpay-gateway.php:6906
+#, php-format
+msgid "Time left to pay: %s"
+msgstr ""
+
+#. translators: %s: remaining time to pay, formatted as a countdown
+#: includes/class-usdtpay-gateway.php:6906
+msgid "The payment window for this order has ended. Do not pay now: reload this page and contact the store before sending anything."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6907
+msgid "Pay with USDT"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6909
+msgid "TEST ORDER: do NOT send real USDT for this order. Test orders are completed with a test token generated by the store admin; if you already sent an exact real payment, contact the store, as it may be credited as a real payment after review."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6916
+msgid "STOP: do NOT pay yet. USDT payment is currently unavailable at this store. Contact the store before sending anything; if you already paid, submit your transaction ID below."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6918
+msgid "STOP: do NOT pay yet. The store wallet address for this network changed (or was removed) after this order was placed, so the address on this order may no longer belong to the store. The amount and address are withheld until the store confirms them. Contact the store and wait for them to confirm the current address and amount before sending anything. Sending USDT to the old address could lose your funds."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6920
+msgid "STOP: do NOT pay yet. The payment window for this order has expired. Contact the store before sending anything; a late payment may not be credited automatically."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6922
+msgid "STOP: do NOT pay yet. The payment instructions for this order could not be verified against the current order. Contact the store before sending anything."
+msgstr ""
+
+#. translators: 1: received amount, 2: expected amount, 3: remaining amount, 4: network label
+#: includes/class-usdtpay-gateway.php:6933
+#, php-format
+msgid "We received %1$s of %2$s USDT and the store confirmed the remainder. Send exactly the remaining %3$s USDT on %4$s to this wallet address; the order is confirmed by the store after review, not automatically:"
+msgstr ""
+
+#. translators: 1: amount, 2: network label
+#: includes/class-usdtpay-gateway.php:6946
+#, php-format
+msgid "Send exactly %1$s USDT on %2$s to this wallet address:"
+msgstr ""
+
+#. translators: %s: unique suffix amount
+#: includes/class-usdtpay-gateway.php:6957
+#, php-format
+msgid "This amount includes a unique fraction (%s USDT) that identifies this order. Send the full amount exactly as shown, with all decimal places, and do not round it to the order total or the payment cannot be matched automatically."
+msgstr ""
+
+#. translators: %s: issuer status
+#: includes/class-usdtpay-gateway.php:6969
+#, php-format
+msgid "Token issuer: %s. Make sure your wallet is sending this exact token on this network."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6979
+msgid "Contract copied"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6979
+#: includes/class-usdtpay-gateway.php:6990
+#: includes/class-usdtpay-gateway.php:6991
+#: includes/class-usdtpay-gateway.php:7009
+msgid "Copy failed — copy it manually"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6979
+msgid "Copy contract"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6983
+msgid "QR code unavailable. Copy the address and amount below instead."
+msgstr ""
+
+#. translators: 1: amount, 2: network label
+#: includes/class-usdtpay-gateway.php:6983
+#, php-format
+msgid "QR code to pay %1$s USDT on %2$s"
+msgstr ""
+
+#. translators: 1: amount, 2: network label
+#: includes/class-usdtpay-gateway.php:6983
+msgid "QR code loading. If it does not appear, copy the address and amount below and send manually."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6984
+msgid "Scan with Trust Wallet on another device. The QR/link goes to link.trustwallet.com with the store address, exact amount and token contract; opening or scanning it exposes your IP address and browser user-agent to Trust Wallet."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6984
+msgid "Scan with your wallet app on another device."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6986
+msgid "No QR code or wallet link is available for this network/address form. Copy the address and amount below and send manually, checking the network and token contract carefully."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6990
+msgid "Address copied"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6990
+msgid "Copy address"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6991
+msgid "Amount copied"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6991
+msgid "Copy amount"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6993
+msgid "Open in Trust Wallet"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6993
+msgid "Open in wallet app"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:6997
+msgid "If your wallet does not open or does not fill in the details, copy the address and amount above and send manually. Before confirming in your wallet, check that the network, token and exact amount match this page; then come back here and paste the transaction ID below. Pay from your own wallet, not directly from an exchange, which may deduct its fee from the amount sent."
+msgstr ""
+
+#. translators: %s: payment comment
+#: includes/class-usdtpay-gateway.php:7005
+#, php-format
+msgid "TON: the address above is the store wallet (owner) address; do not substitute a USDT jetton wallet address. Send USDT as a jetton transfer, not native TON, to the owner address. Include this comment so the store can match your payment: %s. If your wallet includes the comment, it becomes public on-chain and linkable to this payment."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7009
+msgid "Comment copied"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7009
+msgid "Copy comment"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7011
+msgid "TON: the address above is the store wallet (owner) address; do not substitute a USDT jetton wallet address. Send USDT as a jetton transfer, not native TON, to the owner address, for exactly the amount shown."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7016
+msgid "Solana: the address above is the store wallet (owner) address, and the QR/wallet link already targets its USDT token account. If you send manually, send to the owner address exactly as shown; do not substitute a USDT token account / associated token account (ATA) address, or the payment may not be credited automatically."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7019
+msgid "TRON fee warning: a USDT (TRC-20) transfer also needs energy/bandwidth. If your wallet has no energy, the network fee is burned in TRX, so keep extra TRX in your wallet or the transfer may fail. The fee is paid in TRX on top of the USDT amount; it is not deducted from the amount above, so still send the full exact USDT amount."
+msgstr ""
+
+#. translators: 1: fee amount, 2: native coin symbol
+#: includes/class-usdtpay-gateway.php:7027
+#, php-format
+msgid "Recent estimated network fee (may have changed since): about %1$s %2$s for a typical USDT transfer (65,000 gas), paid by you in that coin on top of the USDT amount. It varies with network congestion."
+msgstr ""
+
+#. translators: 1: fee amount, 2: native coin symbol
+#: includes/class-usdtpay-gateway.php:7034
+#, php-format
+msgid "Estimated network fee right now: about %1$s %2$s for a typical USDT transfer (65,000 gas), paid by you in that coin on top of the USDT amount. It varies with network congestion."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7040
+msgid "On this network there is also a small L1 data fee on top of that estimate."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7043
+msgid "You also pay the network fee of your transfer, in that network coin, on top of the USDT amount; it varies with congestion."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7047
+msgid "Warning: send only on the network shown above, and only the token contract shown above. USDT sent on any other network, or a different token, may not be credited and may be unrecoverable; contact the store immediately if that happens."
+msgstr ""
+
+#. translators: %s: remainder deadline date/time with timezone
+#: includes/class-usdtpay-gateway.php:7055
+#, php-format
+msgid "Please send the remainder before %s and submit the new transaction ID below. After that time do not send it: contact the store instead, as a late remainder may not be credited. The order is confirmed by the store after review, not automatically."
+msgstr ""
+
+#. translators: %s: expiry date/time with timezone
+#: includes/class-usdtpay-gateway.php:7061
+#, php-format
+msgid "Please pay before %s, or the order will be cancelled."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7092
+msgid "Transaction signature"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7093
+msgid "Paste the Solana transaction signature exactly as your wallet shows it; letter case matters."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7095
+msgid "64 hexadecimal characters, no 0x"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7096
+msgid "Paste the TRON transaction ID: 64 hexadecimal characters, without any 0x prefix."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7098
+msgid "Transaction hash"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7099
+msgid "Paste the TON transaction hash exactly as your wallet shows it; letter case matters."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7102
+msgid "Paste the transaction hash, starting with 0x."
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7105
+msgid "Transaction ID (TXID / hash) after paying"
+msgstr ""
+
+#: includes/class-usdtpay-gateway.php:7109
+msgid "Verify my payment"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:60
+msgid "USDT on TRON (TRC-20)"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:66
+#: includes/class-usdtpay-networks.php:96
+#: includes/class-usdtpay-networks.php:169
+#: includes/class-usdtpay-networks.php:185
+msgid "Tether native"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:73
+msgid "USDT on BNB Smart Chain (BEP-20)"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:79
+msgid "Binance-Peg (bridged, not issued by Tether)"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:90
+msgid "USDT on Ethereum (ERC-20)"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:107
+msgid "USDT on Polygon (PoS)"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:113
+#: includes/class-usdtpay-networks.php:133
+msgid "USDT0 (backed by USDT locked on Ethereum)"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:127
+msgid "USDT on Arbitrum One"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:145
+msgid "USDT on Base (bridged)"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:151
+msgid "Bridged via Base standard bridge (Tether does not issue on Base)"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:163
+msgid "USDT on Solana (SPL)"
+msgstr ""
+
+#: includes/class-usdtpay-networks.php:179
+msgid "USDT on TON (Jetton)"
+msgstr ""
+
+#. translators: 1: amount, 2: network, 3: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:879
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7417
+#, php-format
+msgid "A second USDT payment of %1$s USDT on %2$s was verified for this already-paid order (TXID %3$s) and claimed for this order. Check whether it needs refunding."
+msgstr ""
+
+#. translators: 1: site name, 2: order id
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:888
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7428
+#, php-format
+msgid "[%1$s] Second USDT payment on paid order #%2$d"
+msgstr ""
+
+#. translators: 1: amount, 2: network, 3: other order id
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:2645
+#, php-format
+msgid "The unique amount %1$s USDT on %2$s is reserved by live order #%3$d, so this order cannot auto-pay that amount. Needs manual reconciliation; do not ask the customer to pay again until reviewed."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:2926
+msgid "A legacy unique-amount reservation for this order could not be migrated to the canonical wallet hash (a canonical row already exists). Needs manual reconciliation."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3020
+msgid "Every 15 minutes (Zorvanx Payment Gateway for USDT)"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3241
+msgid "Zorvanx Payment Gateway for USDT requires WooCommerce, which is not active on this site, so the gateway cannot take payments and its background checks are paused. Install and activate WooCommerce 8.2 or later to use it."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3259
+msgid "Zorvanx Payment Gateway for USDT database migration could not be verified and will be retried. Payments fail closed until it succeeds. Details:"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3264
+msgid "Zorvanx Payment Gateway for USDT requires WooCommerce 8.2 or later. New USDT sales may not work correctly on this version; verification of orders already instructed continues. Please update WooCommerce."
+msgstr ""
+
+#. translators: %d: number of orders
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3272
+#, php-format
+msgid "Zorvanx Payment Gateway for USDT: %d live order shares a unique amount with another live order and was flagged for manual reconciliation instead of auto-pay."
+msgid_plural "Zorvanx Payment Gateway for USDT: %d live orders share a unique amount with another live order and were flagged for manual reconciliation instead of auto-pay."
+msgstr[0] ""
+msgstr[1] ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3310
+msgid "Zorvanx Payment Gateway for USDT cron has never run while orders are due for verification/expiry. Check WP-Cron (DISABLE_WP_CRON needs a real system cron hitting wp-cron.php)."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3312
+msgid "Zorvanx Payment Gateway for USDT cron is running but making no progress while orders are due. Check the PHP error log for usdtpay cron errors."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3313
+msgid "Zorvanx Payment Gateway for USDT cron has not run for over 45 minutes while orders are due for verification. Check WP-Cron (DISABLE_WP_CRON needs a real system cron hitting wp-cron.php)."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3397
+msgid "Zorvanx Payment Gateway for USDT: the same wallet address is configured on more than one site of this network. Anti-replay and unique-amount reservations are per site, so one payment could pay an order on each site. Use one wallet per site/installation."
+msgstr ""
+
+#. translators: %d: number of claims
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3406
+#, php-format
+msgid "Zorvanx Payment Gateway for USDT: %d historical Solana claim truncated by an old schema could not be repaired from order data. Review that order manually before accepting a Solana payment by hand."
+msgid_plural "Zorvanx Payment Gateway for USDT: %d historical Solana claims truncated by an old schema could not be repaired from order data. Review those orders manually before accepting a Solana payment by hand."
+msgstr[0] ""
+msgstr[1] ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3461
+msgid "When you pay with Zorvanx Payment Gateway for USDT, the store records on your order: the network and wallet address shown to you, the exact amount, the transaction ID (TXID) you submit, detected network/amount if you paid on another network, partial-payment TXIDs and amounts, and reconciliation notes. A TXID is public blockchain data; it is kept in an anti-replay ledger so one payment cannot pay two orders, and as accounting history. To verify a payment, the TXID (and for TON, the store wallet address) is sent from this site to the public blockchain endpoints listed under External services in the plugin readme; no account or registration is involved. Verification attempts are rate-limited with a keyed hash (HMAC) of your IP address, kept for at most a few hours. A unique-amount reservation row (network, a plain SHA-256 hash of the public store wallet address, amount, order id and timestamps) is kept while the order is payable/classified (payment window up to 720 hours plus a reconciliation grace of 7-30 days) and purged by cron 30 days after that extended expiry, so up to about 90 days from order creation in the worst classified case; without cron it stays until cron runs. Rate-limit rows hold a keyed hash of your IP and are purged by cron a few hours after their window; without cron they stay until cron runs. Checking whether a Solana/TON refund or configured address is a wallet owner (not a token account) sends that address to the same public blockchain endpoints. If the store configured a TronGrid API key, TRON verification sends it to api.trongrid.io. The Checkout Blocks payment method stores only the network id you selected in your browser session storage. Address-settings imports keep backup copies of previous store wallet addresses, reconciliation CSV exports include refund addresses/TXIDs, and an admin log records settings/acceptance/refund actions by store staff. Uninstalling the plugin keeps the anti-replay ledger and the amount reservations by default, so reinstalling cannot replay a payment or reuse a live unique amount; they are deleted on uninstall only if the site defines USDTPAY_DELETE_DATA_ON_UNINSTALL as true. If you paid on another network or a non-exact amount, that detected payment is recorded for manual reconciliation. Refund records (amount, refund address you provide, network, TXID, date and recording admin) are stored on the order, and opening a refund wallet link sends that refund address and amount to the wallet app provider (for TRON, Trust Wallet). When you pay on TRON, the checkout may show a Trust Wallet payment link/QR (link.trustwallet.com/send) carrying the store wallet address, exact amount and token contract; clicking or scanning it exposes your IP address and browser user-agent to Trust Wallet. If a store admin dismisses the settings-email failure notice, the plugin records who dismissed it and when; that record is removed on uninstall. Test-mode tokens are stored as a hash, plus a plaintext copy in a short-lived (10 minute) admin-only transient so the admin can read it once. Order, reconciliation and test-payment emails to the store admin may include order id, amount, network and TXID, and test-payment emails are marked TEST. Settings-change alert emails to the store admin may include the acting admin user and IP. You can request an export of the data stored on your orders; erasure removes test tokens (hash and plaintext transient) and unsubmitted/extra identifiers, while TXIDs, anti-replay claims, detected/partial/refund records, amount reservations for paid or classified orders and order accounting records are retained and reported as retained to prevent payment replay and for tax/accounting obligations."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3515
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3612
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3625
+msgid "Zorvanx Payment Gateway for USDT payments"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3746
+msgid "USDT transaction IDs, anti-replay claims, detected/partial/refund records and amount reservations on your orders were retained: they are public blockchain/accounting data needed to prevent one payment paying two orders and for tax/accounting obligations."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:3820
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:4318
+#, php-format
+msgid "Automatic follow-up of displaced TXID %s ended (age/attempt cap). Its record is retained for manual reconciliation; it was not claimed automatically."
+msgstr ""
+
+#. translators: %d: minutes until test mode auto-disables
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:4947
+#, php-format
+msgid "Zorvanx Payment Gateway for USDT TEST MODE is ON. Test orders can be completed with a per-order test token and no real payment. It auto-disables in about %d minute; turn it off before selling."
+msgid_plural "Zorvanx Payment Gateway for USDT TEST MODE is ON. Test orders can be completed with a per-order test token and no real payment. It auto-disables in about %d minutes; turn it off before selling."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: user login/id, 2: mint count, 3: amount
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5140
+#, php-format
+msgid "Zorvanx Payment Gateway for USDT test token generated by %1$s (mint %2$d for this test window, order amount %3$s USDT). Token value is not recorded here."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5181
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6083
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8914
+msgid "Invalid order."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5221
+msgid "No test token was generated: test mode must be on, this order must belong to the current test window, be pending/on-hold, unexpired and under the per-order mint cap."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5335
+msgid "The configured final order status was not applied because the order is in a terminal state. Reconcile manually; the payment record is retained."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5350
+msgid "Automatic retries of the configured final order status ended (attempt cap). Apply the status manually; the payment itself stands."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5361
+msgid "USDT payment completed but the configured final order status could not be applied. It will be retried automatically."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5532
+msgid "Automatic completion retries ended (attempt cap; payment_complete keeps being refused). Complete the order manually; the claim is retained."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5539
+msgid "USDT payment verified but WooCommerce refused to complete the order (payment_complete returned false). Completion will be retried automatically; needs manual reconciliation if it keeps failing."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5586
+msgid "Automatic completion rescue ended (attempt cap). Reconcile manually; the payment record and claim are retained."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5618
+msgid "A completion rescue marker was cleared because the order is in a terminal state. Reconcile manually; the payment record is retained."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5646
+msgid "A test completion marker exists but is not bound to this order (cloned/copied meta or legacy marker), so the order was NOT auto-completed. Reconcile manually."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5661
+msgid "A completion marker exists but no real TXID is recorded, so the order was NOT auto-completed. Reconcile manually with the actual transaction ID."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5672
+msgid "USDT payment was verified against a wallet address that no longer matches the configured address (STOP). It was NOT auto-completed; reconcile manually before fulfilment."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5689
+msgid "The payment snapshot no longer matches the order/configuration, so the order was NOT auto-completed. Reconcile manually before fulfilment."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5733
+msgid "A paid completion marker exists but its transaction is not claimed by this order (cloned/copied meta or missing claim), so the order was NOT auto-completed. Reconcile manually."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5763
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6891
+msgid "Zorvanx Payment Gateway for USDT TEST payment (no real funds) via per-order test token."
+msgstr ""
+
+#. translators: 1: site name, 2: order id
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5770
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6898
+#, php-format
+msgid "[%1$s] USDT TEST payment completed (order #%2$d)"
+msgstr ""
+
+#. translators: %s: amount
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5776
+#, php-format
+msgid "An order was just completed with a Zorvanx Payment Gateway for USDT test token (amount %s USDT). No real funds were received; do not ship it as a paid order."
+msgstr ""
+
+#. translators: 1: site name, 2: order id
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5906
+#, php-format
+msgid "[%1$s] USDT payment needs reconciliation (order #%2$d)"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:5910
+msgid "Review it in WooCommerce > USDT Payments. The order was NOT marked paid automatically."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6086
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6355
+msgid "This order was not placed with Zorvanx Payment Gateway for USDT."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6091
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8120
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8930
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8957
+msgid "That transaction ID does not have the right format for this network. Copy it exactly from your wallet or block explorer."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6103
+msgid "Another verification for this order is in progress. Please wait a moment and try again."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6141
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6262
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7019
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7881
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8967
+msgid "Your transaction ID was saved and will be verified automatically."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6405
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6913
+msgid "Test payment accepted."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6406
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6658
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7723
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8068
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8746
+msgid "Payment verified on-chain. Thank you!"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6419
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6627
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6773
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7195
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7207
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7217
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7672
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7703
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7992
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8006
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8041
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8048
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8210
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8349
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8708
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8731
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8758
+msgid "We found your payment, but this order needs manual review by the store before it can be confirmed. Keep your transaction ID."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6512
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6516
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6527
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6830
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7184
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7535
+msgid "This order is already paid."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6556
+msgid "This order has no valid USDT payment details. Contact the store with your transaction ID."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6625
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7215
+msgid "That transaction looks like a payment on another network, not the network for this order. Contact the store with your transaction ID."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6626
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7216
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8487
+msgid "We received more than the exact order total. The store will review and confirm your order manually; keep your transaction ID."
+msgstr ""
+
+#. translators: 1: reason, 2: amount, 3: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6667
+#, php-format
+msgid "Partial USDT payments add up to %2$s USDT (latest TXID %3$s) but were NOT auto-applied: order is %1$s. Needs manual reconciliation. Do not send more."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6678
+msgid "We found your payment, but this order needs manual review by the store before it can be confirmed. Do not send more; keep your transaction ID."
+msgstr ""
+
+#. translators: 1: remaining, 2: network
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6692
+#, php-format
+msgid "Your partial payment was accepted. Send only the remaining %1$s USDT on %2$s to the same address, then submit that transaction ID here. Do not re-send the accepted partial."
+msgstr ""
+
+#. translators: 1: received, 2: expected
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6707
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8807
+#, php-format
+msgid "We received %1$s of %2$s USDT. This order needs manual review by the store; do not send more until they contact you. Keep your transaction ID."
+msgstr ""
+
+#. translators: 1: received, 2: expected, 3: remaining, 4: network
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6719
+#, php-format
+msgid "We received %1$s of %2$s USDT. Send the remaining %3$s USDT on %4$s to the same address, then submit that transaction ID here."
+msgstr ""
+
+#. translators: 1: txid, 2: other order id
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6741
+#, php-format
+msgid "TXID %1$s was submitted here but already paid order #%2$d. Rejected as replay."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6750
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7678
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8011
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8079
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8438
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8714
+msgid "This transaction was already used to pay an order. Each payment can only pay one order."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6827
+msgid "That test token is not valid for this order. Ask the store admin to generate a new one from the order screen."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6885
+msgid "Test payment recorded but the order could not be completed automatically. Contact the store."
+msgstr ""
+
+#. translators: %s: amount
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:6904
+#, php-format
+msgid "TEST: an order was just completed with a Zorvanx Payment Gateway for USDT test token (amount %s USDT). No real funds were received; do not ship it as a paid order."
+msgstr ""
+
+#. translators: 1: received, 2: network, 3: expected, 4: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7127
+#, php-format
+msgid "A USDT payment of %1$s was found on %2$s (TXID %4$s) but this order expects exactly %3$s USDT, so it was NOT claimed for this order. If it is yours, contact the store; do not send more until they confirm."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7145
+msgid "USDT verification endpoints disagreed about this transaction; no credit was given on disputed evidence and verification will retry."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7175
+msgid "A further USDT payment was detected for this already-paid order but the snapshot is incoherent, so it was registered without claiming. Reconcile manually."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7202
+msgid "A USDT payment was detected but the order snapshot no longer matches the order/configuration (total, currency, contract, comment or expiry), so it was NOT claimed or auto-applied. Needs manual reconciliation before fulfilment."
+msgstr ""
+
+#. translators: 1: classification, 2: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7295
+#, php-format
+msgid "The previously pending second payment (TXID %2$s) is now classified as %1$s on-chain. It did not settle; no refund is due for it."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7341
+msgid "A second exact USDT payment was detected for this already-paid order but its amount is reserved by another live order, so it was registered without claiming. Reconcile manually."
+msgstr ""
+
+#. translators: 1: network, 2: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7391
+#, php-format
+msgid "A second TXID submitted for this already-paid order (%2$s on %1$s) already paid another order. It was not claimed here."
+msgstr ""
+
+#. translators: 1: amount, 2: network, 3: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7407
+#, php-format
+msgid "A second USDT payment of %1$s USDT on %2$s is pending confirmations for this already-paid order (TXID %3$s) and was claimed for this order. It is not settled yet; it will be followed automatically."
+msgstr ""
+
+#. translators: 1: amount, 2: network, 3: expected, 4: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7450
+#, php-format
+msgid "A further USDT payment of %1$s USDT on %2$s was detected for this already-paid order (expected exactly %3$s, TXID %4$s). It was registered for manual reconciliation and NOT claimed, because a non-exact amount does not bind to this order."
+msgstr ""
+
+#. translators: %s: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7464
+#, php-format
+msgid "A second TXID was submitted for this already-paid order: %s. No exact second payment was verified for it."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7636
+msgid "Payment found. It is still confirming; we will keep checking automatically. Do not send the accepted partial again."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7665
+msgid "An exact remaining-amount payment was detected on the payment network and claimed for this order for manual review (round remainder or changed wallet address): it was NOT auto-applied and the order was not completed automatically. Confirm it by hand before fulfilling; do not ask the customer to pay the accepted partial again."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7666
+msgid "An exact remaining-amount payment was detected on the payment network but a remainder requirement is missing (own reservation, acceptance time link, coherence or arithmetic), so it was registered without claiming or auto-applying. Needs manual reconciliation; do not ask the customer to pay the accepted partial again."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7683
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8016
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8084
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8443
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8719
+msgid "We could not record the payment right now. Your transaction ID was saved and we will verify it automatically."
+msgstr ""
+
+#. translators: 1: remaining amount, 2: network, 3: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7711
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8739
+#, php-format
+msgid "USDT remaining amount verified on-chain: %1$s USDT on %2$s (TXID %3$s), completing an admin-accepted partial payment."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7876
+msgid "We found a payment, but this order needs manual review by the store before it can be confirmed. Keep your transaction ID; do not pay again until they confirm."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7911
+msgid "A non-exact USDT payment was detected on another network and registered without claiming, because only the exact unique amount binds to this order. Needs manual reconciliation; do not ask the customer to pay again until reviewed."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7916
+msgid "We found a payment, but it needs manual review by the store before it can be confirmed. Keep your transaction ID; do not pay again until they confirm."
+msgstr ""
+
+#. translators: 1: claimed networks, 2: unclaimed networks
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7973
+#, php-format
+msgid "This TXID also appears as an exact USDT payment to the store on another network. Claimed for this order: %1$s. Not claimed: %2$s. Check for a duplicate payment."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:7990
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8004
+msgid "An exact USDT payment was detected but its amount is reserved by another live order, so it was registered without claiming. Needs manual reconciliation."
+msgstr ""
+
+#. translators: 1: reason, 2: amount, 3: network, 4: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8031
+#, php-format
+msgid "USDT payment verified (%2$s USDT on %3$s, TXID %4$s) but NOT auto-applied: order is %1$s. Needs manual reconciliation before fulfilment."
+msgstr ""
+
+#. translators: 1: amount, 2: network, 3: confirmations, 4: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8060
+#, php-format
+msgid "USDT payment verified on-chain: %1$s USDT on %2$s, %3$d confirmations. TXID: %4$s"
+msgstr ""
+
+#. translators: 1: current confirmations, 2: required confirmations
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8102
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8621
+#, php-format
+msgid "Payment found. It has %1$d of %2$d confirmation; we will keep checking automatically."
+msgid_plural "Payment found. It has %1$d of %2$d confirmations; we will keep checking automatically."
+msgstr[0] ""
+msgstr[1] ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8164
+msgid "A wrong-network payment could not be re-verified after repeated attempts. Needs manual reconciliation; keep the transaction ID."
+msgstr ""
+
+#. translators: 1: classification, 2: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8178
+#, php-format
+msgid "Submitted TXID classified as %1$s (TXID %2$s). No payment was applied."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8186
+msgid "Transaction not found on this network yet. If you just paid, wait a minute and try again; also check you paid on the network shown above."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8187
+msgid "That transaction contains no USDT transfer on this network."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8188
+msgid "That transaction did not pay our wallet address. Check the address and network you sent to."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8189
+msgid "That transaction failed on-chain, so no payment was made."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8203
+msgid "The blockchain verifier flagged this transaction for manual review; it was registered without claiming or auto-applying. Needs manual reconciliation."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8225
+msgid "We could not reach the blockchain right now. Your transaction ID was saved and we will verify it automatically."
+msgstr ""
+
+#. translators: 1: network, 2: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8308
+#, php-format
+msgid "Customer transaction is a USDT payment on %1$s (TXID %2$s) but part of it already paid another order or is reserved by another live order. All exact matches were checked and every claimable one was claimed. Needs manual reconciliation."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8320
+msgid "We found a payment on another network, but it needs manual review by the store. Keep your transaction ID."
+msgstr ""
+
+#. translators: 1: amount, 2: network, 3: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8340
+#, php-format
+msgid "An exact USDT payment of %1$s USDT on %2$s (TXID %3$s) was paid to the currently configured wallet address, not the order snapshot address. It was claimed for this order and needs manual reconciliation; it was NOT auto-applied."
+msgstr ""
+
+#. translators: 1: detected network, 2: txid, 3: order network, 4: detected amount, 5: expected amount, 6: confirmations, 7: required confirmations
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8372
+#, php-format
+msgid "Customer transaction is a USDT payment of %4$s USDT on %1$s, not the network chosen for this order (%3$s, expected %5$s USDT). TXID %2$s was claimed under %1$s (%6$d of %7$d confirmations). Needs manual reconciliation; do not ask the customer to pay again until reviewed."
+msgstr ""
+
+#. translators: 1: detected network, 2: txid, 3: order network, 4: detected amount, 5: expected amount, 6: confirmations, 7: required confirmations
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8377
+#, php-format
+msgid "Customer transaction is a USDT payment of %4$s USDT on %1$s, not the network chosen for this order (%3$s, expected %5$s USDT). TXID %2$s is pending/unsettled (%6$d of %7$d confirmations) and not yet claimed; it will be followed automatically. Needs manual reconciliation; do not ask the customer to pay again until reviewed."
+msgstr ""
+
+#. translators: %d: number of networks
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8383
+#, php-format
+msgid "The same TXID matched the exact amount on %d network; all are recorded in the detected list."
+msgid_plural "The same TXID matched the exact amount on %d networks; all are recorded in the detected list."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: site name, 2: order id
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8393
+#, php-format
+msgid "[%1$s] USDT wrong-network payment needs reconciliation (order #%2$d)"
+msgstr ""
+
+#. translators: %s: detected network label
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8405
+#, php-format
+msgid "That transaction looks like a payment on %s, not the network for this order. Contact the store with your transaction ID; do not pay again until they confirm."
+msgstr ""
+
+#. translators: 1: received total, 2: expected, 3: txid, 4: claimed note
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8463
+#, php-format
+msgid "USDT overpayment: received %1$s USDT in total, expected %2$s (latest TXID %3$s). %4$s Needs manual reconciliation in WooCommerce > USDT Payments."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8468
+msgid "The exact-amount payment was claimed for this order."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8469
+msgid "It was registered without claiming, because a non-exact amount does not bind to this order; accepting it manually will claim it."
+msgstr ""
+
+#. translators: 1: site name, 2: order id
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8477
+#, php-format
+msgid "[%1$s] USDT overpayment needs reconciliation (order #%2$d)"
+msgstr ""
+
+#. translators: %s: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8573
+#, php-format
+msgid "Submitted TXID %s has a net USDT amount of zero for our wallet, so no payment was applied or claimed."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8580
+msgid "That transaction did not pay the exact order total to our wallet. Contact the store with your transaction ID; do not pay again until they confirm."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8701
+msgid "An exact remaining-amount payment was detected and claimed for this order for manual review (round remainder or changed wallet address): it was NOT auto-applied and the order was not completed automatically. Confirm it by hand before fulfilling; do not ask the customer to pay the accepted partial again."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8702
+msgid "An exact remaining-amount payment was detected but a remainder requirement is missing (own reservation, acceptance time link, coherence or arithmetic), so it was registered without claiming or auto-applying. Needs manual reconciliation; do not ask the customer to pay the accepted partial again."
+msgstr ""
+
+#. translators: 1: received, 2: expected, 3: network, 4: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8795
+#, php-format
+msgid "A non-exact USDT payment of %1$s USDT (expected exactly %2$s) on %3$s (TXID %4$s) was registered for manual reconciliation and NOT claimed or auto-credited, because only the exact unique amount binds to this order. Accepting it manually will claim it; the customer must not send more until reviewed."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8922
+msgid "You are not allowed to verify this order."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8954
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:8974
+msgid "Too many verification attempts. Please wait and try again later."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:9143
+msgid "Status set by Zorvanx Payment Gateway for USDT after a recorded refund change (automatic retry)."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:9158
+msgid "Automatic retries of the refund-driven order status ended. Move the order status manually; the refund record itself stands."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:9503
+msgid "Automatic claim retry ended: the payment was claimed or definitively classified. The record is retained for manual reconciliation."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:9938
+msgid "Automatic wrong-network sweep ended (age/attempt cap or already swept). The payment record is retained for manual reconciliation."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:9947
+msgid "Automatic follow-up of a pending second payment ended (age/attempt cap). Its record is retained for manual reconciliation; check whether it needs refunding."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:9950
+msgid "Automatic follow-up of an unsettled wrong-network payment ended (age/attempt cap). Its record is retained for manual reconciliation."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:9957
+msgid "Automatic claim retry ended (age/attempt cap). The payment record is retained for manual reconciliation; it was not claimed automatically."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:9962
+msgid "Automatic USDT follow-up for this classified order ended after 30 days. The payment record is retained for manual reconciliation."
+msgstr ""
+
+#. translators: %s: previous classification
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10108
+#, php-format
+msgid "USDT order classified as %s passed its reconciliation grace period and was cancelled to release stock. Any payment claim/partials are retained; reconcile manually before accepting or refunding. Do not ask the customer to pay again until reviewed."
+msgstr ""
+
+#. translators: %s: classification
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10121
+#, php-format
+msgid "USDT order classified as %s passed its reconciliation grace period and was cancelled to release stock. The payment record is retained for manual reconciliation."
+msgstr ""
+
+#. translators: 1: site name, 2: order id
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10129
+#, php-format
+msgid "[%1$s] USDT classified order cancelled after grace period (order #%2$d)"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10133
+msgid "A classified USDT order was cancelled to release stock after its reconciliation grace period. Its payment record is retained in WooCommerce > USDT Payments."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10138
+msgid "USDT reconciliation grace period expired; cancelled to release stock. Payment record retained for manual reconciliation."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10158
+msgid "This USDT order expired with an unresolved submitted TXID after its follow-up budget. The payment record is retained; reconcile manually before accepting or refunding."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10167
+msgid "This USDT order expired with recorded payment evidence and was cancelled to release stock. The payment record is retained; reconcile manually before accepting or refunding."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10177
+msgid "USDT payment window expired with recorded payment evidence; payment record retained for manual reconciliation."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10178
+msgid "USDT payment window expired without a verified payment."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10259
+msgid "Not a Zorvanx Payment Gateway for USDT order."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10279
+msgctxt "order meta box label"
+msgid "Network"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10280
+msgid "Expected amount"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10281
+msgctxt "order meta box label"
+msgid "Wallet"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10282
+msgctxt "order meta box label"
+msgid "Status"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10283
+msgctxt "order meta box label"
+msgid "Paid"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10283
+msgctxt "order paid or not"
+msgid "yes"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10283
+msgctxt "order paid or not"
+msgid "no"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10290
+msgid "Detected network"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10291
+msgid "Detected TXID"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10294
+msgid "Detected amount"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10299
+msgid "Detected confirmations"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10309
+msgid "Also detected on"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10315
+msgid "Wrong-network amount (not claimed)"
+msgstr ""
+
+#. translators: 1: amount, 2: network, 3: txid
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10317
+#, php-format
+msgid "%1$s USDT on %2$s (TXID %3$s) — not the exact order amount, not claimed"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10324
+msgid "Address divergence"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10324
+msgid "STOP: snapshot address no longer matches the configured wallet. Auto-pay is blocked; reconcile manually."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10328
+msgid "Review reason"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10331
+msgid "Payment evidence"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10331
+msgid "Unreadable or conflicting: totals are unknown and acceptance and refunds are blocked until reviewed."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10338
+msgid "Partial payments"
+msgstr ""
+
+#. translators: 1: count, 2: total received
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10341
+#, php-format
+msgid "%1$d settled partial payment totalling %2$s USDT"
+msgid_plural "%1$d settled partial payments totalling %2$s USDT"
+msgstr[0] ""
+msgstr[1] ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10345
+msgid "Partial payment evidence present; settled total unknown (see Payment evidence)."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10349
+msgid "Remaining amount"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10352
+msgid "round remainder: an exact payment is claimed for manual review, not auto-completed"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10356
+msgid "TEST PAYMENT — no real USDT was received for this order."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10362
+msgid "Detected payment"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10400
+msgid "Submit this token as the transaction ID to complete this test order (single use, expires soon):"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10408
+msgid "Generate test token"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10486
+msgid "Assisted refund (no keys)"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10488
+msgid "Recorded refunds (recorded, not verified on-chain):"
+msgstr ""
+
+#. translators: 1: date, 2: user
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10517
+#, php-format
+msgid "Recorded %1$s by %2$s"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10546
+msgid "Fully refunded (recorded total reached the received total). Do not send another refund for this order."
+msgstr ""
+
+#. translators: %s: remaining refundable USDT
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10556
+#, php-format
+msgid "Refundable left: %s USDT. Records are not verified on-chain and do not create a WooCommerce refund or restock items. Check exchange memo/tag requirements and that the address is the customer wallet owner (not a token account / jetton wallet) before sending. Recording does not send any funds."
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10563
+msgid "Refund amount (USDT)"
+msgstr ""
+
+#: zorvanx-payment-gateway-for-usdt-and-woocommerce.php:10575
+msgid "This refund is paid from funds outside this order (external funds)"
+msgstr ""
+
+#: assets/js/blocks.js:467
+#: assets/js/blocks.js:519
+msgid "The network this order was placed on is no longer available, so it cannot be paid here. Please contact the store."
+msgstr ""
+
+#: assets/js/blocks.js:476
+msgid "Please choose a network to pay on. USDT payment is not available on the selected network."
+msgstr ""
+
+#: assets/js/blocks.js:522
+msgid "USDT payment is not available right now. Please choose another payment method."
+msgstr ""
+
+#. translators: %s: network label, e.g. USDT on TRON (TRC-20)
+#: assets/js/blocks.js:529
+#, js-format
+msgid "Network you will pay on: %s"
+msgstr ""
+
+#: assets/js/blocks.js:589
+msgid "Please choose a network to pay on."
+msgstr ""
